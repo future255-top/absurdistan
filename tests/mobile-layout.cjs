@@ -13,7 +13,7 @@ const path=require('node:path');
   const validate=async label=>{
    const layout=await page.evaluate(()=>{
     const vw=document.documentElement.clientWidth;
-    const boxes=[...document.querySelectorAll('.shell,#app,.game-layout,.game-main,.game-sidebar,.player-list,.question-card,.message,.cards,.answer,.controls')].filter(e=>e.getClientRects().length);
+    const boxes=[...document.querySelectorAll('.shell,#app,.game-layout,.game-main,.game-sidebar,.player-list,.question-card,.message,.cards,.answer,.controls,.round-clock,.pause-banner,.victory-hero,.standings,.final-actions')].filter(e=>e.getClientRects().length);
     return {vw,scrollWidth:document.documentElement.scrollWidth,
       overflow:boxes.filter(e=>{let b=e.getBoundingClientRect();return b.left < -1 || b.right > vw+1 || ((e.matches('.question-card,.answer,.message')||e.matches('.player-list')&&innerWidth<=570)&&e.scrollWidth>e.clientWidth+2)}).map(e=>({class:e.className,w:e.clientWidth,scroll:e.scrollWidth,right:e.getBoundingClientRect().right}))};
    });
@@ -25,6 +25,7 @@ const path=require('node:path');
   await page.evaluate(()=>{
    mode='solo';setup('Testovací analytik s dlhším menom','',5);
    for(let i=0;i<7;i++) addBot();
+   state.players.forEach(p=>p.bot=false);
    startGame();
    // Stress layout with the longest prompt, longest answer cards, and maximum players.
    const longestQ=questions.map((q,i)=>({i,length:q[0].length})).sort((a,b)=>b.length-a.length)[0].i;
@@ -41,6 +42,28 @@ const path=require('node:path');
   await validate('judge phase, seven two-card responses');
   await page.locator('button[data-act^="judge:"]').first().click();
   await validate('result');
+  await page.evaluate(()=>{state.round=10;state.players[0].score=state.target-1;sync()});
+  assert.equal(await page.locator('.near-win').count(),1);
+  await page.locator('button[data-act="next"]').click();
+  await validate('10-round break');
+  await page.locator('button[data-act^="select:"]').nth(0).click();
+  await page.locator('button[data-act^="select:"]').nth(1).click();
+  await validate('two selected joker cards');
+  await page.locator('button[data-act="exchange"]').click();
+  await validate('joker exchanged');
+  await page.locator('button[data-act="ready"]').click();
+  await page.evaluate(()=>{for(const p of state.players.slice(1))readyBreak(p.id,10)});
+  await validate('round 11 with new timer');
+  await page.evaluate(()=>{
+    state.players[0].score=state.target-1;state.judge=state.players[1].id;
+    for(const p of state.players)if(state.phase==='answer'&&p.id!==state.judge)submit(p.id,p.hand.slice(0,questions[state.q][1]),state.round);
+    judge(state.judge,state.choices.find(c=>c.player===me).id,state.round);
+  });
+  assert.equal(await page.locator('.victory-hero h1').count(),1);
+  await validate('final winner');
+  await page.locator('button[data-act="restart"]').click();
+  await validate('rematch settings');
+  assert.equal(await page.locator('#lobbyTimer').inputValue(),'30');
   assert.deepEqual(errors,[],'uncaught browser errors');
   await context.close();
  }

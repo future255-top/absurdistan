@@ -6,6 +6,7 @@ on:
     paths:
       - index.html
       - tests/mobile-layout.cjs
+      - tests/gameplay.cjs
       - .github/workflows/mobile-layout.yml
 permissions:
   contents: read
@@ -17,6 +18,8 @@ jobs:
       - uses: actions/checkout@v4
       - name: Install browser test runner
         run: npm install --no-save --ignore-scripts playwright@1.56.1
+      - name: Validate game rules
+        run: node tests/gameplay.cjs
       - name: Validate mobile layout at six widths
         run: node tests/mobile-layout.cjs
       - uses: actions/upload-artifact@v4
