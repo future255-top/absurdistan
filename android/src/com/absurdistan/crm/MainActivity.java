@@ -56,10 +56,13 @@ public class MainActivity extends Activity {
     private void fallback() {
         if(offline) return;
         offline=true;
-        web.post(() -> {
-            web.stopLoading();
-            // Android's bundled asset paths are available independently of general file access.
-            web.loadUrl(OFFLINE);
+        web.post(new Runnable() {
+            @Override public void run() {
+                if (web != null) {
+                    web.stopLoading();
+                    web.loadUrl(OFFLINE);
+                }
+            }
         });
     }
     @Override protected void onSaveInstanceState(Bundle out) {
@@ -69,7 +72,9 @@ public class MainActivity extends Activity {
     @Override public void onBackPressed() {
         if(web!=null && web.canGoBack()){web.goBack();return;}
         new AlertDialog.Builder(this).setTitle("Ukončiť Absurdistan?").setMessage("Prebiehajúca hra sa pri ukončení môže stratiť.")
-            .setNegativeButton("Pokračovať",null).setPositiveButton("Ukončiť",(d,w)->finish()).show();
+            .setNegativeButton("Pokračovať",null).setPositiveButton("Ukončiť",new android.content.DialogInterface.OnClickListener() {
+                @Override public void onClick(android.content.DialogInterface dialog,int which) { finish(); }
+            }).show();
     }
     @Override protected void onDestroy() {
         if(web!=null){web.destroy();web=null;}
