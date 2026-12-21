@@ -1,6 +1,6 @@
 # Absurdistan – CRM edícia
 
-Originálna slovenská párty kartová hra pre 3 až 8 hráčov, so 106 otázkami a 251 originálnymi odpoveďami z fiktívneho prostredia analytického CRM, reportingu, poisťovníctva a kancelárskej satiry. Obsahuje aj drsnejší humor.
+Originálna slovenská párty kartová hra pre 3 až 8 hráčov, so 184 otázkami a 411 originálnymi odpoveďami z fiktívneho prostredia analytického CRM, reportingu, poisťovníctva a kancelárskej satiry. Obsahuje aj drsnejší humor.
 
 ## Spustenie
 

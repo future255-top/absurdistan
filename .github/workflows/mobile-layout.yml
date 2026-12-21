@@ -1,0 +1,27 @@
+name: Test mobile layouts
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - index.html
+      - tests/mobile-layout.cjs
+      - .github/workflows/mobile-layout.yml
+permissions:
+  contents: read
+jobs:
+  responsive:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install browser test runner
+        run: npm install --no-save --ignore-scripts playwright@1.56.1
+      - name: Validate mobile layout at six widths
+        run: node tests/mobile-layout.cjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: mobile-layout-test
+          path: mobile-layout-393.png
+          if-no-files-found: ignore

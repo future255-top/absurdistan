@@ -1,5 +1,5 @@
 'use strict';
-const CACHE='absurdistan-crm-mobile-20261221-v1';
+const CACHE='absurdistan-crm-mobile-20261221-v2';
 const HOME=new URL('./',self.registration.scope).href;
 const ASSETS=['./','./index.html','./manifest.webmanifest','./icons/icon-192.png','./icons/icon-512.png'];
 self.addEventListener('install',event=>{
