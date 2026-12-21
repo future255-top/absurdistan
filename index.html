@@ -142,6 +142,17 @@ body{-webkit-tap-highlight-color:transparent}
   .answer,.table-cards .answer{min-height:104px}
 }
 
+
+@media(min-width:571px) and (max-width:850px){
+  .hero{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .hero>div{min-width:0;max-width:100%}
+  .hero-art{overflow:hidden;min-height:270px;min-width:0}
+  .card-demo{width:clamp(140px,23vw,192px);min-height:220px;font-size:19px;padding:17px}
+  .demo-one{transform:rotate(-9deg) translateX(-35px)}
+  .demo-two{transform:rotate(9deg) translateX(40px)}
+  .menu-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+
 </style>
 </head>
 <body><main class="shell"><header><div class="brand"><div class="logo">✦</div> ABSURDISTAN</div><div class="header-actions"><button class="btn subtle install-button" id="installBtn" aria-label="Nainštalovať aplikáciu">⬇ App</button><button class="btn subtle" id="rulesBtn">? Pravidlá</button></div></header><div id="app"></div><footer class="footer">Absurdistan · CRM edícia · Fiktívna kancelárska satira.</footer></main>
