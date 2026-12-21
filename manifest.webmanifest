@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "Absurdistan – CRM edícia",
+  "short_name": "Absurdistan",
+  "description": "Slovenská kartová hra o analytickom CRM, reportingu a korporátnom chaose.",
+  "lang": "sk",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#101222",
+  "theme_color": "#17182b",
+  "icons": [
+    {"src":"icons/icon-192.png","sizes":"192x192","type":"image/png","purpose":"any maskable"},
+    {"src":"icons/icon-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}
+  ]
+}

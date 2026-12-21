@@ -15,3 +15,9 @@ Otvorte `index.html` v prehliadači alebo použite GitHub Pages. V nastaveniach 
 Statická aplikácia bez prihlasovania, bez databázy a bez inštalácie. Online režim používa WebRTC a PeerJS 1.5.5 z verejného CDN a verejný signalizačný server PeerJS. Dostupnosť alebo sieťové obmedzenia môžu ovplyvniť online režim; hostiteľ udržiava autoritatívny stav v pamäti. Pri odpojení hosťa počas hry ho nahradí bot. Boti volia odpovede z vlastnej ruky a rozhodujú náhodne. Nejde o AI jazykové modely. Na pokojné skúšanie stačí režim proti botom.
 
 Hra je samostatný originálny projekt s vlastnou identitou, dizajnom a textami kariet. Nie je oficiálnym vydaním žiadnej inej kartovej hry.
+
+## Mobilná verzia
+
+Rozhranie je optimalizované pre telefóny. Na Androide môžeš hru pridať na domovskú obrazovku cez menu prehliadača alebo tlačidlo App. Webová aplikácia sa potom otvára v samostatnom okne, a po prvom načítaní podporuje režim proti botom offline. Online režim vyžaduje internet.
+
+Priečinok `android/` obsahuje zdrojový kód jednoduchej Android aplikácie s natívnym kontajnerom WebView, ktorá otvára aktuálnu verziu webovej hry a pri nedostupnom internete ponúkne pribalenú verziu. GitHub Actions zostavuje testovacie APK. Nie je to publikácia v Google Play ani natívne prepísaný herný engine.

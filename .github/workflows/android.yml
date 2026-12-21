@@ -1,0 +1,32 @@
+name: Build Android APK
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'android/**'
+      - '.github/workflows/android.yml'
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build and verify signed APK
+        run: bash android/build.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Absurdistan-Android
+          path: build/android/Absurdistan.apk
+      - name: Publish APK
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="android-v1.0.0"
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" build/android/Absurdistan.apk --clobber
+          else
+            gh release create "$TAG" build/android/Absurdistan.apk --target "$GITHUB_SHA" --title "Absurdistan – Android 1.0.0" --notes "Testovacia Android aplikácia so zabudovaným webovým herným rozhraním a offline režimom. Otvára aktuálnu verziu hry cez GitHub Pages. APK je podpísané testovacím kľúčom."
+          fi
