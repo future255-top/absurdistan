@@ -75,6 +75,7 @@ body{-webkit-tap-highlight-color:transparent}
    on the game grid. Never crop content just to mask an overflow. */
 .shell{width:100%;max-width:1220px;min-width:0}
 #app,.game-layout,.game-main,.game-sidebar,.panel,.player-list,.cards,.answer,.message,.question-card,.section-title,.round-row,.topbar{min-width:0;max-width:100%}
+.question-card:after{right:15px;transform:none}
 .question-card p,.message>div,.winner p,.answer>div,.name{min-width:0;overflow-wrap:anywhere;white-space:normal}
 .game-main,.game-sidebar,.cards,.question-card,.message{width:100%}
 .cards>*{min-width:0;max-width:100%}
@@ -109,6 +110,7 @@ body{-webkit-tap-highlight-color:transparent}
   .question-card{padding:16px;min-height:118px;gap:12px;justify-content:center;overflow:hidden}
   .question-card p{font-size:clamp(21px,5.6vw,27px);line-height:1.2;max-width:100%;font-weight:900;letter-spacing:-.035em}
   .question-card .tiny{font-size:10px;letter-spacing:.08em}
+  .question-card:after{font-size:110px;bottom:-22px;right:9px}
   .message{padding:12px;gap:8px;margin:10px 0}
   .message>div{width:100%;min-width:0!important}
   .message strong{font-size:14px}
