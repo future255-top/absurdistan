@@ -1,0 +1,3286 @@
+[
+  {
+    "question": "Čo sa v CRM oficiálne nazýva „drobné zadanie“?",
+    "picks": 1,
+    "examples": [
+      [
+        "Zadanie s názvom „RÝCHLO“ a 16 Excelovými prílohami."
+      ],
+      [
+        "Úplne zbytočná úloha s extrémne dôležitým deadlinom."
+      ]
+    ]
+  },
+  {
+    "question": "Čo sa skrýva v stĺpci POZNAMKA, ktorý nikto desať rokov nekontroloval?",
+    "picks": 1,
+    "examples": [
+      [
+        "Dátový záznam s produktom „Nerozumiem“."
+      ],
+      [
+        "Komentár v SQL: „NEVYMAZÁVAŤ!!! neviem prečo.“"
+      ]
+    ]
+  },
+  {
+    "question": "Najnovšia funkcionalita SAS Enterprise Guide: ___.",
+    "picks": 1,
+    "examples": [
+      [
+        "SAS, ktorý po stlačení Run predstiera, že nikdy neexistoval."
+      ],
+      [
+        "SAS projekt s názvom „Kto tento kokotizmus napísal?“."
+      ]
+    ]
+  },
+  {
+    "question": "Čo zaručene dostaneš, keď si otvoríš Power BI päť minút pred poradou?",
+    "picks": 1,
+    "examples": [
+      [
+        "Excel, ktorý spadol tesne pred CTRL+S."
+      ],
+      [
+        "Červená bodka na dashboarde, ktorá zvoláva operatívnu poradu."
+      ]
+    ]
+  },
+  {
+    "question": "Skutočný dôvod, prečo nesedí GWP na cent: ___.",
+    "picks": 1,
+    "examples": [
+      [
+        "GWP upravené podľa nálady zadávateľa."
+      ],
+      [
+        "Mimoriadna porada o jednom eure rozdielu v GWP."
+      ]
+    ]
+  },
+  {
+    "question": "Čo všetko sa dá schovať pod pojem „metodický rozdiel“?",
+    "picks": 1,
+    "examples": [
+      [
+        "Report predpisu s 12 rôznymi definíciami predpisu."
+      ],
+      [
+        "Produkcia bez stornovaných zmlúv, pretože by to pokazilo výsledok."
+      ]
+    ]
+  },
+  {
+    "question": "Čo je v poisťovni považované za mimoriadnu udalosť?",
+    "picks": 1,
+    "examples": [
+      [
+        "Nedopatrením zverejnené skutočné čísla."
+      ],
+      [
+        "Poistka založená 31. februára."
+      ]
+    ]
+  },
+  {
+    "question": "Môj najväčší analytický úspech za tento kvartál: ___.",
+    "picks": 1,
+    "examples": [
+      [
+        "Jediný dokument, ktorý sa volá finálny a aj ním naozaj je."
+      ],
+      [
+        "Ranné hlásenie „máme problém“ bez akejkoľvek ďalšej informácie."
+      ]
+    ]
+  },
+  {
+    "question": "Čo bolo skutočným cieľom poslednej obchodnej kampane?",
+    "picks": 1,
+    "examples": [
+      [
+        "Kampaň úspešne zacielená na zamestnancov poisťovne."
+      ],
+      [
+        "Obchodná kampaň pre ľudí, ktorí nechcú ďalšiu obchodnú kampaň."
+      ]
+    ]
+  },
+  {
+    "question": "Hlavný dôvod, prečo má distribučná sieť zase nedostatočné výsledky: ___.",
+    "picks": 1,
+    "examples": [
+      [
+        "Interná sieť, externá sieť a tajná tretia sieť v Exceli."
+      ],
+      [
+        "Maklér evidovaný súčasne vo všetkých regiónoch."
+      ]
+    ]
+  },
+  {
+    "question": "Čo by si našiel v dátovom sklade po odchode posledného seniora?",
+    "picks": 1,
+    "examples": [
+      [
+        "DATA step dlhý 900 riadkov bez jediného komentára."
+      ],
+      [
+        "Tri fungujúce skripty, jeden vyhodený senior a päť nových požiadaviek."
+      ]
+    ]
+  },
+  {
+    "question": "Čo je najspoľahlivejším zdrojom pravdy v našom reporte?",
+    "picks": 1,
+    "examples": [
+      [
+        "Šéfov pocit z čísla, ktorý je silnejší než matematika."
+      ],
+      [
+        "PDF dokument, ktorý slúži ako master databáza."
+      ]
+    ]
+  },
+  {
+    "question": "Čo si predstavuje obchod pod pojmom „len rýchlo pozri do dát“?",
+    "picks": 1,
+    "examples": [
+      [
+        "„Potrebujeme len jednu tabuľku, nič komplikované.“"
+      ],
+      [
+        "Hlúpa úloha, ktorá si vyžaduje diplom z astrofyziky."
+      ]
+    ]
+  },
+  {
+    "question": "Najnovšia metrika úspešnosti maklérov: ___.",
+    "picks": 1,
+    "examples": [
+      [
+        "Výkonnostná metrika „koláče zjedené na porade“."
+      ],
+      [
+        "Obchodník s výkonom 120 % po prepočte celého plánu nadol."
+      ]
+    ]
+  },
+  {
+    "question": "Čo v skutočnosti znamená zelená farba v reporte produkcie?",
+    "picks": 1,
+    "examples": [
+      [
+        "Červená šípka premaľovaná na zelenú."
+      ],
+      [
+        "WARNING maskovaný farebným zvýraznením zelenou."
+      ]
+    ]
+  },
+  {
+    "question": "Čo by malo byť povinnou súčasťou školenia pre nového analytika?",
+    "picks": 1,
+    "examples": [
+      [
+        "Povinné školenie o tom, ako si nájsť odpoveď bez otravovania seniora."
+      ],
+      [
+        "Onboarding zakončený samostatnou mesačnou uzávierkou."
+      ]
+    ]
+  },
+  {
+    "question": "Čo je vlastne príčinou poklesu produkcie v majetkovom poistení?",
+    "picks": 1,
+    "examples": [
+      [
+        "Majetkové poistenie s nulovou poistnou sumou."
+      ],
+      [
+        "Poistenie majetku s predmetom poistenia „asi dom“."
+      ]
+    ]
+  },
+  {
+    "question": "Čo je výsledkom toho, že manažér dostal prístup k slicrom v Power BI?",
+    "picks": 1,
+    "examples": [
+      [
+        "Zadávateľ, ktorého predstava sa mení s každým kliknutím v slicri."
+      ],
+      [
+        "Riaditeľ požadujúci odstrániť z grafu všetky záporné čísla."
+      ]
+    ]
+  },
+  {
+    "question": "Tajná ingrediencia úspešného reportingu: ___.",
+    "picks": 1,
+    "examples": [
+      [
+        "CTRL+Z, najpopulárnejší analytický nástroj."
+      ],
+      [
+        "Magické stlačenie F5, ktorým sa rieši dátová kvalita."
+      ]
+    ]
+  },
+  {
+    "question": "Čo sa určite nesmie zabudnúť poslať pred uzávierkou?",
+    "picks": 1,
+    "examples": [
+      [
+        "Podklady, ktoré mali prísť už minulý pondelok."
+      ],
+      [
+        "Ranné hlásenie „máme problém“ bez akejkoľvek ďalšej informácie."
+      ]
+    ]
+  },
+  {
+    "question": "Čo sa vyskytne na poslednom slajde prezentácie pre vedenie?",
+    "picks": 1,
+    "examples": [
+      [
+        "Úvodný slide s názvom „Nastavenie ďalšieho smerovania“."
+      ],
+      [
+        "Prázdna obrazovka s názvom „Strategický pohľad“."
+      ]
+    ]
+  },
+  {
+    "question": "Čo by mala pokrývať nová poistka pre analytikov?",
+    "picks": 1,
+    "examples": [
+      [
+        "Poistné krytie proti ďalšiemu prepracovaniu."
+      ],
+      [
+        "Poistenie proti nekonečným požiadavkám obchodníkov."
+      ]
+    ]
+  },
+  {
+    "question": "Čo by mal obsahovať report s názvom „komplexná analýza kmeňa“?",
+    "picks": 1,
+    "examples": [
+      [
+        "Report predpisu s 12 rôznymi definíciami predpisu."
+      ],
+      [
+        "Kmeňová poistka, ktorej skutočný stav pozná iba jeden kolega."
+      ]
+    ]
+  },
+  {
+    "question": "Excel zamrzol. Čo bolo pravdepodobnou príčinou?",
+    "picks": 1,
+    "examples": [
+      [
+        "Excel s 32 hárkami, z ktorých 31 obsahuje kópiu toho istého."
+      ],
+      [
+        "Excelová bunka, ktorá blokuje celý analytický tím."
+      ]
+    ]
+  },
+  {
+    "question": "Čo je skutočným dôvodom, prečo sa SAS job spúšťa o tretej ráno?",
+    "picks": 1,
+    "examples": [
+      [
+        "Podozrivo úspešná produkcia z posledného dňa v mesiaci."
+      ],
+      [
+        "Query, ktorá sa spúšťa 45 minút a na konci vypíše jednu nulu."
+      ]
+    ]
+  },
+  {
+    "question": "Kolega nahlásil problém s dátami. Čo bolo príčinou?",
+    "picks": 1,
+    "examples": [
+      [
+        "Aktualizácia zdrojovej tabuľky bez oznámenia, že sa zmenil jej význam."
+      ],
+      [
+        "Dvojitý JOIN s trojnásobným výsledkom."
+      ]
+    ]
+  },
+  {
+    "question": "Čo bude mať najväčší vplyv na splnenie ročného plánu?",
+    "picks": 1,
+    "examples": [
+      [
+        "Zvýšenie plánu o desať percent na základe dobrej nálady."
+      ],
+      [
+        "Plán produkcie zvýšený o 20 % ku koncu roka."
+      ]
+    ]
+  },
+  {
+    "question": "Čo sa zmestí do piatich minút medzi dvomi poradami?",
+    "picks": 1,
+    "examples": [
+      [
+        "Šálka kávy financovaná zo súkromných zdrojov."
+      ],
+      [
+        "Päťminútový call trvajúci do obeda."
+      ]
+    ]
+  },
+  {
+    "question": "Najväčšia hrozba pre mesačnú uzávierku: ___.",
+    "picks": 1,
+    "examples": [
+      [
+        "Kávovar zamrznutý presne počas mesačnej uzávierky."
+      ],
+      [
+        "Zmiznutý vzťah v dátovom modeli počas uzávierky."
+      ]
+    ]
+  },
+  {
+    "question": "Čo je najväčšou novinkou, ktorá koluje v kuchynke?",
+    "picks": 1,
+    "examples": [
+      [
+        "Nová priorita vyhlásená pred dverami výťahu."
+      ],
+      [
+        "Všetky kľúčové osoby na dovolenke v rovnaký deň."
+      ]
+    ]
+  },
+  {
+    "question": "Čo sa stratilo počas migrácie na nový DWH?",
+    "picks": 1,
+    "examples": [
+      [
+        "Dátový sklad s ôsmimi dátumami vzniku zmluvy."
+      ],
+      [
+        "Desať rokov historických dát a nulová historická pamäť tímu."
+      ]
+    ]
+  },
+  {
+    "question": "Čo býva v poisťovni považované za „automatizovaný proces“?",
+    "picks": 1,
+    "examples": [
+      [
+        "Live dashboard aktualizovaný ručne raz za mesiac."
+      ],
+      [
+        "Automatizovaný proces, ktorý sa spúšťa zaklopaním na stôl analytika."
+      ]
+    ]
+  },
+  {
+    "question": "Čo nájdeš pod názvom FINAL v zdieľanom priečinku?",
+    "picks": 1,
+    "examples": [
+      [
+        "Nový súbor „Kópia z FINÁLNA_verzia_18_nové_FINÁLNE“."
+      ],
+      [
+        "Nový súbor „Správne čísla ale ešte nie úplne“."
+      ]
+    ]
+  },
+  {
+    "question": "Nová agenda analytického CRM: ___.",
+    "picks": 1,
+    "examples": [
+      [
+        "Čerstvo vytvorený dashboard na monitorovanie starých dashboardov."
+      ],
+      [
+        "Analytická pracovná skupina na analýzu pracovných skupín."
+      ]
+    ]
+  },
+  {
+    "question": "Čo je najhoršia správa, ktorú môžeš dostať o 15:59 v piatok?",
+    "picks": 1,
+    "examples": [
+      [
+        "Nové zadanie v piatok o 15:58."
+      ],
+      [
+        "„Ide o strategickú vec, deadline máme dnes.“"
+      ]
+    ]
+  },
+  {
+    "question": "Čo zaručene urýchli schvaľovanie analytického zadania?",
+    "picks": 1,
+    "examples": [
+      [
+        "Hromadné schválenie zadania bez prečítania zadania."
+      ],
+      [
+        "Oficiálny súhlas s ignorovaním reality do budúcej uzávierky."
+      ]
+    ]
+  },
+  {
+    "question": "Čo sa skrýva za vetou kolegu „máme to pod kontrolou“?",
+    "picks": 1,
+    "examples": [
+      [
+        "Nadšený status „on track“ deň pred katastrofou."
+      ],
+      [
+        "Tímová dohoda bez dohody tímu."
+      ]
+    ]
+  },
+  {
+    "question": "Čo sa podarilo odhaliť pri hĺbkovej analýze storna?",
+    "picks": 1,
+    "examples": [
+      [
+        "Analýza storna rozdelená na 14 dôvodov „iné“."
+      ],
+      [
+        "Storno po kampani na zníženie storna."
+      ]
+    ]
+  },
+  {
+    "question": "Najlepšia výhovorka na presunutie deadlinu: ___.",
+    "picks": 1,
+    "examples": [
+      [
+        "Termín dodania: ideálne včera."
+      ],
+      [
+        "Podklady, ktoré mali prísť už minulý pondelok."
+      ]
+    ]
+  },
+  {
+    "question": "Čo vznikne spojením kmeňa a produkcie bez konzultácie s metodikom?",
+    "picks": 1,
+    "examples": [
+      [
+        "Krížový join medzi produkciou a všetkými poistnými zmluvami od roku 1998."
+      ],
+      [
+        "Dvojitý JOIN s trojnásobným výsledkom."
+      ]
+    ]
+  },
+  {
+    "question": "Čo by malo byť na titulnej strane príručky SAS Guide?",
+    "picks": 1,
+    "examples": [
+      [
+        "Komentár v SQL: „NEVYMAZÁVAŤ!!! neviem prečo.“"
+      ],
+      [
+        "SAS projekt s názvom „Kto tento kokotizmus napísal?“."
+      ]
+    ]
+  },
+  {
+    "question": "Čo dostaneš, keď si vyžiadaš detailnú špecifikáciu zadania?",
+    "picks": 1,
+    "examples": [
+      [
+        "Zadanie bez začiatku, konca a dát."
+      ],
+      [
+        "Vysvetlenie požiadavky pomocou troch nečitateľných screenshotov."
+      ]
+    ]
+  },
+  {
+    "question": "Čo sa v skutočnosti skrýva za záhadnou kategóriou „ostatné“?",
+    "picks": 1,
+    "examples": [
+      [
+        "Produkt „ostatné“, tvoriaci polovicu portfólia."
+      ],
+      [
+        "Analýza storna rozdelená na 14 dôvodov „iné“."
+      ]
+    ]
+  },
+  {
+    "question": "Čo by samostatne zaslúžilo SharePoint?",
+    "picks": 1,
+    "examples": [
+      [
+        "Dve otvorené tabule Kanban, tri backlogy a žiadny systém."
+      ],
+      [
+        "Excel so zoznamom agend, ktoré po mojom odchode ostanú bez majiteľa."
+      ]
+    ]
+  },
+  {
+    "question": "Čo musí analytik obetovať, aby dostal tri dni dovolenky?",
+    "picks": 1,
+    "examples": [
+      [
+        "Dovolenka schválená s podmienkou dodať všetky budúce úlohy."
+      ],
+      [
+        "Uzávierka vykonaná silou vôle."
+      ]
+    ]
+  },
+  {
+    "question": "Čo by mal obsahovať nový riaditeľský dashboard?",
+    "picks": 1,
+    "examples": [
+      [
+        "KPI bez menovateľa."
+      ],
+      [
+        "Filter „Zobraziť len úspešných kolegov“."
+      ]
+    ]
+  },
+  {
+    "question": "Najdôležitejší bod programu dnešnej porady: ___.",
+    "picks": 1,
+    "examples": [
+      [
+        "Brainstorming, ktorého výsledkom je ďalší brainstorming."
+      ],
+      [
+        "Stretnutie na schválenie termínu ďalšieho stretnutia."
+      ]
+    ]
+  },
+  {
+    "question": "Čo je podľa zadávateľa definícia hotového reportu?",
+    "picks": 1,
+    "examples": [
+      [
+        "Jediný dokument, ktorý sa volá finálny a aj ním naozaj je."
+      ],
+      [
+        "„Pošli to zatiaľ tak, metodiku doladíme potom.“"
+      ]
+    ]
+  },
+  {
+    "question": "Čo najčastejšie spustí neplánovaný refresh datasetu?",
+    "picks": 1,
+    "examples": [
+      [
+        "Červená bodka na dashboarde, ktorá zvoláva operatívnu poradu."
+      ],
+      [
+        "Trojitý refresh v nádeji, že čísla pochopia zadanie."
+      ]
+    ]
+  },
+  {
+    "question": "Čo je skutočným dôvodom, prečo kampaň štartuje v pondelok ráno?",
+    "picks": 1,
+    "examples": [
+      [
+        "Nová kampaň s termínom štartu pred schválením zadania."
+      ],
+      [
+        "Plánovanie kampaní metódou „kto skôr zakričí“."
+      ]
+    ]
+  },
+  {
+    "question": "Čo vznikne, keď si obchod sám nastaví segmentáciu klientov?",
+    "picks": 1,
+    "examples": [
+      [
+        "Segment klientov vytvorený losovaním z klobúka."
+      ],
+      [
+        "Klientský segment založený na obľúbenosti farby modrej."
+      ]
+    ]
+  },
+  {
+    "question": "Najväčšia záhada internej distribučnej siete: ___.",
+    "picks": 1,
+    "examples": [
+      [
+        "Interná sieť, externá sieť a tajná tretia sieť v Exceli."
+      ],
+      [
+        "Maklér evidovaný súčasne vo všetkých regiónoch."
+      ]
+    ]
+  },
+  {
+    "question": "Čo sa stane, keď makléri dostanú report bez filtrov?",
+    "picks": 1,
+    "examples": [
+      [
+        "Maklér, ktorý požaduje vlastné farby v centrálnom reporte."
+      ],
+      [
+        "Človek, ktorý si vypýta detailný výstup a otvorí iba prvý riadok."
+      ]
+    ]
+  },
+  {
+    "question": "Čo je najhorším prekvapením v e-maile od zadávateľa?",
+    "picks": 1,
+    "examples": [
+      [
+        "Tri dodatočné požiadavky po schválení finálnej verzie."
+      ],
+      [
+        "Kolega, ktorý poslal zadanie bez prílohy, ale s veľkým výkričníkom."
+      ]
+    ]
+  },
+  {
+    "question": "Čo by malo byť uložené v histórii verzií Excelu?",
+    "picks": 1,
+    "examples": [
+      [
+        "História verzií, v ktorej je jediný autor: „Neznámy používateľ“."
+      ],
+      [
+        "Nový súbor „Kópia z FINÁLNA_verzia_18_nové_FINÁLNE“."
+      ]
+    ]
+  },
+  {
+    "question": "Čo najviac pomôže pri znižovaní storna?",
+    "picks": 1,
+    "examples": [
+      [
+        "Proaktívna retencia vykonaná s trojmesačným oneskorením."
+      ],
+      [
+        "Balíček vernostných výhod: ďalšie dva telefonáty a tri SMS."
+      ]
+    ]
+  },
+  {
+    "question": "Čo reálne motivuje ľudí k účasti na nepovinnej porade?",
+    "picks": 1,
+    "examples": [
+      [
+        "Malé občerstvenie ako kompenzácia za štvrťročné prepracovanie."
+      ],
+      [
+        "Šálka kávy financovaná zo súkromných zdrojov."
+      ]
+    ]
+  },
+  {
+    "question": "Čo je skutočným výsledkom projektu na zefektívnenie reportingu?",
+    "picks": 1,
+    "examples": [
+      [
+        "Report o nevyužívaní reportov."
+      ],
+      [
+        "Čerstvo vytvorený dashboard na monitorovanie starých dashboardov."
+      ]
+    ]
+  },
+  {
+    "question": "Čo sa stratilo pri poslednom prepracovaní kampane?",
+    "picks": 1,
+    "examples": [
+      [
+        "Kampaň s definovanou cieľovou skupinou „všetci okrem niektorých“."
+      ],
+      [
+        "Dva produkty navyše a nulový súhlas s kontaktovaním."
+      ]
+    ]
+  },
+  {
+    "question": "Čo odhalí audit, keby sa pozrel do CRM zdieľaného priečinka?",
+    "picks": 1,
+    "examples": [
+      [
+        "Dátový súbor chránený heslom „heslo“."
+      ],
+      [
+        "PDF dokument, ktorý slúži ako master databáza."
+      ]
+    ]
+  },
+  {
+    "question": "Čo je vedľajším účinkom desiatich priorít prvej úrovne?",
+    "picks": 1,
+    "examples": [
+      [
+        "Päť urgentných priorít označených rôznymi odtieňmi červenej."
+      ],
+      [
+        "Firemná presilovka: sedem zadávateľov na jedného analytika."
+      ]
+    ]
+  },
+  {
+    "question": "Čo by mala byť hlavným KPI úspešného analytika?",
+    "picks": 1,
+    "examples": [
+      [
+        "KPI analytika: počet zadržaných nadávok za hodinu."
+      ],
+      [
+        "Výkonnostná metrika „koláče zjedené na porade“."
+      ]
+    ]
+  },
+  {
+    "question": "Čo prezradí, že v tíme nastala sezóna dovoleniek?",
+    "picks": 1,
+    "examples": [
+      [
+        "Všetky kľúčové osoby na dovolenke v rovnaký deň."
+      ],
+      [
+        "Kolega na dovolenke, ktorý je paradoxne jediný online."
+      ]
+    ]
+  },
+  {
+    "question": "Čo máš v kalendári namiesto obednej prestávky?",
+    "picks": 1,
+    "examples": [
+      [
+        "Porada naplánovaná na celý čas, ktorý bol určený na vyriešenie problému."
+      ],
+      [
+        "Nový kalendárny konflikt päť minút po vyhlásení meeting-free dňa."
+      ]
+    ]
+  },
+  {
+    "question": "Čo je najhorší možný darček pre kolegu z analytiky?",
+    "picks": 1,
+    "examples": [
+      [
+        "Hlúpa úloha, ktorá si vyžaduje diplom z astrofyziky."
+      ],
+      [
+        "Prvý deň po dovolenke s 19 urgentnými úlohami."
+      ]
+    ]
+  },
+  {
+    "question": "Čo zanechal predošlý analytik v dokumentácii?",
+    "picks": 1,
+    "examples": [
+      [
+        "Komentár v SQL: „NEVYMAZÁVAŤ!!! neviem prečo.“"
+      ],
+      [
+        "Päť makier od človeka, ktorý už štyri roky nepracuje vo firme."
+      ]
+    ]
+  },
+  {
+    "question": "Čo by sa malo povinne uvádzať v popise kampane?",
+    "picks": 1,
+    "examples": [
+      [
+        "Nová kampaň s termínom štartu pred schválením zadania."
+      ],
+      [
+        "Kampaň s definovanou cieľovou skupinou „všetci okrem niektorých“."
+      ]
+    ]
+  },
+  {
+    "question": "Čo vyžaduje najvyšší stupeň schválenia?",
+    "picks": 1,
+    "examples": [
+      [
+        "Rozhodnutie, že rozhodnutie sa presunie na budúci týždeň."
+      ],
+      [
+        "Podpis vedúceho, ktorý sa týka inej verzie dokumentu."
+      ]
+    ]
+  },
+  {
+    "question": "Čo sa zmenilo po zavedení jednotnej metodiky predpisu?",
+    "picks": 1,
+    "examples": [
+      [
+        "Report predpisu s 12 rôznymi definíciami predpisu."
+      ],
+      [
+        "Zmena metodiky deň po publikovaní výročného reportu."
+      ]
+    ]
+  },
+  {
+    "question": "Čo by dokázalo prinútiť všetkých kolegov používať rovnaký názov stĺpca?",
+    "picks": 1,
+    "examples": [
+      [
+        "Hodinová debata o rozdiele medzi „a“ a „alebo“."
+      ],
+      [
+        "Zápisnica s vetou „bude sa riešiť“, bez toho, kto, kedy a ako."
+      ]
+    ]
+  },
+  {
+    "question": "Čo si analytik želá, keď otvorí 40-stranové zadanie?",
+    "picks": 1,
+    "examples": [
+      [
+        "Vypnutie notifikácií Teams bez pocitu viny."
+      ],
+      [
+        "ticho"
+      ]
+    ]
+  },
+  {
+    "question": "Čo je dôvodom, prečo sa ten istý report prerába už piatykrát?",
+    "picks": 1,
+    "examples": [
+      [
+        "Tri dodatočné požiadavky po schválení finálnej verzie."
+      ],
+      [
+        "Nekonečné prepracovanie tabuľky bez zmeny jediného čísla."
+      ]
+    ]
+  },
+  {
+    "question": "Čo sa vrátilo z pripomienkového kola?",
+    "picks": 1,
+    "examples": [
+      [
+        "Pripomienka k zápisnici, že v zápisnici nie je pripomienka."
+      ],
+      [
+        "Prepracovanie prepracovania po porade o prepracovaní."
+      ]
+    ]
+  },
+  {
+    "question": "Čo bolo nahradené novou „inovatívnou“ funkcionalitou?",
+    "picks": 1,
+    "examples": [
+      [
+        "Nové pole na zadávanie starého poľa."
+      ],
+      [
+        "AI automatizácia prepisovania čísel z Excelu do PowerPointu."
+      ]
+    ]
+  },
+  {
+    "question": "Čo sa odohráva v hlave analytika, keď mu niekto povie „len pridaj jeden filter“?",
+    "picks": 1,
+    "examples": [
+      [
+        "výčitky svedomia"
+      ],
+      [
+        "Nahlas vyslovené „do piče“ počas zdieľania obrazovky."
+      ]
+    ]
+  },
+  {
+    "question": "Čo je najhorší nepriateľ kvalitného reportingu?",
+    "picks": 1,
+    "examples": [
+      [
+        "Hlúpa úloha, ktorá si vyžaduje diplom z astrofyziky."
+      ],
+      [
+        "Porada naplánovaná na celý čas, ktorý bol určený na vyriešenie problému."
+      ]
+    ]
+  },
+  {
+    "question": "Čo si obchod predstavuje pod pojmom dátová kvalita?",
+    "picks": 1,
+    "examples": [
+      [
+        "Vysvetlenie dátovej kvality prostredníctvom troch smajlíkov."
+      ],
+      [
+        "Červená šípka premaľovaná na zelenú."
+      ]
+    ]
+  },
+  {
+    "question": "Čo by sa našlo pod každou treťou poistnou zmluvou?",
+    "picks": 1,
+    "examples": [
+      [
+        "Jedna poistná zmluva, päť klientov a štyri rodné čísla."
+      ],
+      [
+        "Dve zmluvy s rovnakým číslom, ale odlišným osudom."
+      ]
+    ]
+  },
+  {
+    "question": "Čo je ideálny dôvod na novú operatívnu poradu?",
+    "picks": 1,
+    "examples": [
+      [
+        "Dve hodiny diskusie o farbe jednej ikony."
+      ],
+      [
+        "Stretnutie na schválenie termínu ďalšieho stretnutia."
+      ]
+    ]
+  },
+  {
+    "question": "Čo je najhoršia príloha k mailu s predmetom „urgentné“?",
+    "picks": 1,
+    "examples": [
+      [
+        "Zadanie s názvom „RÝCHLO“ a 16 Excelovými prílohami."
+      ],
+      [
+        "Nový súbor „Správne čísla ale ešte nie úplne“."
+      ]
+    ]
+  },
+  {
+    "question": "Čo bude v poisťovni aj po digitalizácii stále manuálne?",
+    "picks": 1,
+    "examples": [
+      [
+        "Manuálne zadaná hodnota do „automatického“ reportu."
+      ],
+      [
+        "Manuálny prepis reportu do prezentácie kvôli dizajnu."
+      ]
+    ]
+  },
+  {
+    "question": "Čo je výsledkom vypnutia automatického prepočítavania v Exceli?",
+    "picks": 1,
+    "examples": [
+      [
+        "Pivotka bez refreshu, ale s veľkým sebavedomím."
+      ],
+      [
+        "Číslo, ktoré bolo správne iba v pondelok."
+      ]
+    ]
+  },
+  {
+    "question": "Čo je v skutočnosti prioritou číslo jeden?",
+    "picks": 1,
+    "examples": [
+      [
+        "Priorita P0,5, pretože P1 už nestačí."
+      ],
+      [
+        "Jediná neurgentná úloha: obed."
+      ]
+    ]
+  },
+  {
+    "question": "Čo by mal dostať kolega, ktorý odovzdá zadanie bez jediného príkladu?",
+    "picks": 1,
+    "examples": [
+      [
+        "Hlúpa úloha, ktorá si vyžaduje diplom z astrofyziky."
+      ],
+      [
+        "Zlatá medaila za profesionálne odkladanie hlúpych úloh."
+      ]
+    ]
+  },
+  {
+    "question": "Čo sa odohralo v kuchynke počas prezentácie kvartálnych výsledkov?",
+    "picks": 1,
+    "examples": [
+      [
+        "Kuchynkový summit o tom, kto nechal hrnček v dreze."
+      ],
+      [
+        "Súboj o poslednú kávovú kapsulu."
+      ]
+    ]
+  },
+  {
+    "question": "Na ročný plán nám stačia dve veci: ___ a ___.",
+    "picks": 2,
+    "examples": [
+      [
+        "Uzávierka vykonaná silou vôle.",
+        "Zvýšenie plánu o desať percent na základe dobrej nálady."
+      ],
+      [
+        "Plán produkcie zvýšený o 20 % ku koncu roka.",
+        "Prísľub kapacity, ktorá neexistuje."
+      ]
+    ]
+  },
+  {
+    "question": "Nový postup uzávierky obsahuje dva povinné kroky: ___ a ___.",
+    "picks": 2,
+    "examples": [
+      [
+        "Zúfalé volanie na IT helpdesk v poslednej minúte uzávierky.",
+        "Trojitý refresh v nádeji, že čísla pochopia zadanie."
+      ],
+      [
+        "Magické stlačenie F5, ktorým sa rieši dátová kvalita.",
+        "Uzávierka vykonaná silou vôle."
+      ]
+    ]
+  },
+  {
+    "question": "Ideálne analytické zadanie sa skladá z dvoch častí: ___ a ___.",
+    "picks": 2,
+    "examples": [
+      [
+        "Zadanie bez začiatku, konca a dát.",
+        "Tri dodatočné požiadavky po schválení finálnej verzie."
+      ],
+      [
+        "Vysvetlenie požiadavky pomocou troch nečitateľných screenshotov.",
+        "„Ide o strategickú vec, deadline máme dnes.“"
+      ]
+    ]
+  },
+  {
+    "question": "Dva piliere moderného analytického CRM: ___ a ___.",
+    "picks": 2,
+    "examples": [
+      [
+        "PDF dokument, ktorý slúži ako master databáza.",
+        "Automatizovaný proces, ktorý sa spúšťa zaklopaním na stôl analytika."
+      ],
+      [
+        "Report pre report o reporte.",
+        "Firemná stratégia založená na kopírovaní farebných buniek."
+      ]
+    ]
+  },
+  {
+    "question": "Čo sa skombinovalo, aby vznikol najhorší PBI report v histórii? ___ a ___.",
+    "picks": 2,
+    "examples": [
+      [
+        "KPI bez menovateľa.",
+        "Zvislá os grafu, ktorá začína v obchodníkových snoch."
+      ],
+      [
+        "Zmiznutý vzťah v dátovom modeli počas uzávierky.",
+        "Manuálny prepis reportu do prezentácie kvôli dizajnu."
+      ]
+    ]
+  },
+  {
+    "question": "Na porade sa striedajú dve témy: ___ a ___.",
+    "picks": 2,
+    "examples": [
+      [
+        "Brainstorming, ktorého výsledkom je ďalší brainstorming.",
+        "Rozhodnutie, že rozhodnutie sa presunie na budúci týždeň."
+      ],
+      [
+        "Päť urgentných priorít označených rôznymi odtieňmi červenej.",
+        "Stretnutie na schválenie termínu ďalšieho stretnutia."
+      ]
+    ]
+  },
+  {
+    "question": "Tajomstvo úspešnej kampane? ___ a ___.",
+    "picks": 2,
+    "examples": [
+      [
+        "Kampaň s definovanou cieľovou skupinou „všetci okrem niektorých“.",
+        "Konverzia vypočítaná z počtu odoslaných e-mailov."
+      ],
+      [
+        "CRM scoring podľa počtu kávičiek vypitých zadávateľom.",
+        "Vynikajúci zásah kampane do firemných testovacích účtov."
+      ]
+    ]
+  },
+  {
+    "question": "Dve veci, ktoré zohľadňuje nová metodika výpočtu kmeňa: ___ a ___.",
+    "picks": 2,
+    "examples": [
+      [
+        "Dátový sklad s ôsmimi dátumami vzniku zmluvy.",
+        "Kmeň, ktorý sa prepočítava iba vtedy, keď sa zmení metodika."
+      ],
+      [
+        "Klient, ktorý je súčasne aktívny, zaniknutý aj potenciálny.",
+        "Prírastok kmeňa po odstránení starých filtrov."
+      ]
+    ]
+  },
+  {
+    "question": "Zázračná kombinácia na zníženie storna: ___ a ___.",
+    "picks": 2,
+    "examples": [
+      [
+        "Proaktívna retencia vykonaná s trojmesačným oneskorením.",
+        "Balíček vernostných výhod: ďalšie dva telefonáty a tri SMS."
+      ],
+      [
+        "Storno po kampani na zníženie storna.",
+        "Storno, ktoré sa odmietlo identifikovať ako storno."
+      ]
+    ]
+  },
+  {
+    "question": "Kolega pred dovolenkou odovzdal dve veci: ___ a ___.",
+    "picks": 2,
+    "examples": [
+      [
+        "Dovolenkový autoresponder s vetou „v urgentných prípadoch ma kontaktujte“.",
+        "Odovzdanie tajomného priečinka s názvom „Na toto nesiahaj“."
+      ],
+      [
+        "Zastupovanie šiestich kolegov naraz.",
+        "Slot v kalendári s názvom „NERUŠIŤ“, ktorý nikto nerešpektuje."
+      ]
+    ]
+  },
+  {
+    "question": "Prečo nefunguje distribučný report? ___ a ___.",
+    "picks": 2,
+    "examples": [
+      [
+        "Interná sieť, externá sieť a tajná tretia sieť v Exceli.",
+        "Maklér evidovaný súčasne vo všetkých regiónoch."
+      ],
+      [
+        "Maklér, ktorý požaduje vlastné farby v centrálnom reporte.",
+        "Maklérska produkcia započítaná dvakrát, lebo je dôležitá."
+      ]
+    ]
+  },
+  {
+    "question": "Dve hlavné príčiny nesediaceho GWP: ___ a ___.",
+    "picks": 2,
+    "examples": [
+      [
+        "GWP upravené podľa nálady zadávateľa.",
+        "GWP navýšené o očakávania obchodného oddelenia."
+      ],
+      [
+        "Mimoriadna porada o jednom eure rozdielu v GWP.",
+        "Dvojitý JOIN s trojnásobným výsledkom."
+      ]
+    ]
+  },
+  {
+    "question": "Dve veci, ktoré sme nečakane spojili v SAS Guide: ___ a ___.",
+    "picks": 2,
+    "examples": [
+      [
+        "INNER JOIN, ktorý nenávratne odstránil tretinu klientov.",
+        "Krížový join medzi produkciou a všetkými poistnými zmluvami od roku 1998."
+      ],
+      [
+        "PROC SQL s poznámkou „snáď to neni blbosť“.",
+        "Pracovná tabuľka s 18 miliónmi riadkov kvôli medzere v kľúči."
+      ]
+    ]
+  },
+  {
+    "question": "Pred plánovaným termínom prídu vždy dve veci: ___ a ___.",
+    "picks": 2,
+    "examples": [
+      [
+        "Podklady, ktoré mali prísť už minulý pondelok.",
+        "Tri dodatočné požiadavky po schválení finálnej verzie."
+      ],
+      [
+        "Nové zadanie v piatok o 15:58.",
+        "Mail „len pripomínam“ po štyroch minútach."
+      ]
+    ]
+  },
+  {
+    "question": "Dve veci, ktoré rozhodne nepatria do meetingu o prioritách: ___ a ___.",
+    "picks": 2,
+    "examples": [
+      [
+        "Kuchynkový summit o tom, kto nechal hrnček v dreze.",
+        "Výkonnostná metrika „koláče zjedené na porade“."
+      ],
+      [
+        "Všetci účastníci zapnutí na mute okrem človeka, ktorý obeduje.",
+        "Súboj o poslednú kávovú kapsulu."
+      ]
+    ]
+  },
+  {
+    "question": "Úspešný zadávateľ potrebuje len ___ a ___.",
+    "picks": 2,
+    "examples": [
+      [
+        "„Potrebujeme len jednu tabuľku, nič komplikované.“",
+        "„Ide o strategickú vec, deadline máme dnes.“"
+      ],
+      [
+        "Kolega, ktorý nevie, čo chce, ale vie, že to chce dnes.",
+        "Vysvetlenie požiadavky pomocou troch nečitateľných screenshotov."
+      ]
+    ]
+  },
+  {
+    "question": "Dve veci, z ktorých vzniklo nové analytické zadanie: ___ a ___.",
+    "picks": 2,
+    "examples": [
+      [
+        "Tri dodatočné požiadavky po schválení finálnej verzie.",
+        "Zadávateľ, ktorého predstava sa mení s každým kliknutím v slicri."
+      ],
+      [
+        "Nápad z porady, ktorý sa tvári ako záväzné zadanie.",
+        "Úloha označená ako jednoduchá po tom, čo si na nej vylámal zuby celý tím."
+      ]
+    ]
+  },
+  {
+    "question": "Nový dashboard prezentuje dva hlavné ukazovatele: ___ a ___.",
+    "picks": 2,
+    "examples": [
+      [
+        "KPI bez menovateľa.",
+        "Výkonnostná metrika „koláče zjedené na porade“."
+      ],
+      [
+        "KPI analytika: počet zadržaných nadávok za hodinu.",
+        "Počet klientov na pobočku delený počtom pocitov."
+      ]
+    ]
+  },
+  {
+    "question": "Najlepšie využitie voľného piatka: ___ a ___.",
+    "picks": 2,
+    "examples": [
+      [
+        "Naplánovaná dovolenka s otvoreným služobným notebookom.",
+        "Tri obedy z benzínky počas deadline týždňa."
+      ],
+      [
+        "Posledná káva v kuchynke bez požiadavky „len rýchlo“.",
+        "ticho"
+      ]
+    ]
+  },
+  {
+    "question": "Hlavné vysvetlenie, prečo report nebol dodaný: ___ a ___.",
+    "picks": 2,
+    "examples": [
+      [
+        "Porada naplánovaná na celý čas, ktorý bol určený na vyriešenie problému.",
+        "Podklady, ktoré mali prísť už minulý pondelok."
+      ],
+      [
+        "Termín dodania: ideálne včera.",
+        "Presunutie všetkých priorít bez presunutia jediného termínu."
+      ]
+    ]
+  },
+  {
+    "question": "Čo objaví kolega pri prvom otvorení SAS Guide?",
+    "picks": 1,
+    "examples": [
+      [
+        "SAS projekt s troma tisíckami prepojených uzlov."
+      ],
+      [
+        "Query, ktorá sa spúšťa 45 minút a na konci vypíše jednu nulu."
+      ]
+    ]
+  },
+  {
+    "question": "Čo spôsobilo, že včera fungujúci SAS job dnes nenájde jediného klienta?",
+    "picks": 1,
+    "examples": [
+      [
+        "LEFT JOIN, ktorý tajne funguje ako INNER JOIN."
+      ],
+      [
+        "Aktualizácia zdrojovej tabuľky bez oznámenia, že sa zmenil jej význam."
+      ]
+    ]
+  },
+  {
+    "question": "Čo by mal obsahovať návod s názvom „Ako prežiť uzávierku bez následkov“?",
+    "picks": 1,
+    "examples": [
+      [
+        "Zúfalé volanie na IT helpdesk v poslednej minúte uzávierky."
+      ],
+      [
+        "Uzávierka vykonaná silou vôle."
+      ]
+    ]
+  },
+  {
+    "question": "Aký bude nový dôvod storna v internom číselníku?",
+    "picks": 1,
+    "examples": [
+      [
+        "Analýza storna rozdelená na 14 dôvodov „iné“."
+      ],
+      [
+        "Storno, ktoré sa odmietlo identifikovať ako storno."
+      ]
+    ]
+  },
+  {
+    "question": "Čo by malo sprevádzať neúspešný nočný refresh produkcie?",
+    "picks": 1,
+    "examples": [
+      [
+        "Hrdinský soundtrack k prvému úspešnému refreshu po dovolenke."
+      ],
+      [
+        "Do kelu, zase sú tam duplicity."
+      ]
+    ]
+  },
+  {
+    "question": "Čo sa ukrýva za číslom, ktoré vypadá až príliš dobre?",
+    "picks": 1,
+    "examples": [
+      [
+        "Graf skrátený na os Y od 99,8 %."
+      ],
+      [
+        "Obchodné výsledky, ktoré vyzerajú lepšie bez minulého roka."
+      ]
+    ]
+  },
+  {
+    "question": "Čo odhalila kontrola zmlúv po zmene produktového číselníka?",
+    "picks": 1,
+    "examples": [
+      [
+        "Dve zmluvy s rovnakým číslom, ale odlišným osudom."
+      ],
+      [
+        "Dátový záznam s produktom „Nerozumiem“."
+      ]
+    ]
+  },
+  {
+    "question": "Čo je najčastejším zdrojom poznania v produktovom oddelení?",
+    "picks": 1,
+    "examples": [
+      [
+        "Kompletná analýza vykonaná na základe jednej náhodnej anekdoty."
+      ],
+      [
+        "Šéfov pocit z čísla, ktorý je silnejší než matematika."
+      ]
+    ]
+  },
+  {
+    "question": "Čo by mal analytik dostať za každé slovo „ešte“ v zadaní?",
+    "picks": 1,
+    "examples": [
+      [
+        "Malé občerstvenie ako kompenzácia za štvrťročné prepracovanie."
+      ],
+      [
+        "Zlatá medaila za profesionálne odkladanie hlúpych úloh."
+      ]
+    ]
+  },
+  {
+    "question": "Čo je definitívnym dôkazom, že segmentácia klientov funguje?",
+    "picks": 1,
+    "examples": [
+      [
+        "Segment klientov vytvorený losovaním z klobúka."
+      ],
+      [
+        "Úspešná kampaň s tromi konverziami, z ktorých dve boli testovacie."
+      ]
+    ]
+  },
+  {
+    "question": "Čo sa objavilo v exporte pre internú distribúciu?",
+    "picks": 1,
+    "examples": [
+      [
+        "Interná sieť, externá sieť a tajná tretia sieť v Exceli."
+      ],
+      [
+        "Maklérska produkcia započítaná dvakrát, lebo je dôležitá."
+      ]
+    ]
+  },
+  {
+    "question": "Čo bude súčasťou nového systému odmeňovania maklérov?",
+    "picks": 1,
+    "examples": [
+      [
+        "Hlavný KPI riaditeľa: počet úloh, ktoré už nerieši on."
+      ],
+      [
+        "Obchodník s výkonom 120 % po prepočte celého plánu nadol."
+      ]
+    ]
+  },
+  {
+    "question": "Čo je skutočným dôvodom, prečo má Bratislava zápornú produkciu?",
+    "picks": 1,
+    "examples": [
+      [
+        "Nulový počet klientov v regióne s najvyššou produkciou."
+      ],
+      [
+        "Počet nových zmlúv vyjadrený ako záporné číslo."
+      ]
+    ]
+  },
+  {
+    "question": "Čo sa vyriešilo presunutím úlohy do stĺpca „V riešení“?",
+    "picks": 1,
+    "examples": [
+      [
+        "Rozhodnutie, že rozhodnutie sa presunie na budúci týždeň."
+      ],
+      [
+        "Pracovná úloha, ktorá prekročila vlastnú životnosť."
+      ]
+    ]
+  },
+  {
+    "question": "Čo stojí na každej druhej strane metodiky kmeňa?",
+    "picks": 1,
+    "examples": [
+      [
+        "Report predpisu s 12 rôznymi definíciami predpisu."
+      ],
+      [
+        "Pofidérna definícia „porovnateľného obdobia“."
+      ]
+    ]
+  },
+  {
+    "question": "Čo sa považuje za korektné vysvetlenie medziročného poklesu?",
+    "picks": 1,
+    "examples": [
+      [
+        "Obchodné výsledky, ktoré vyzerajú lepšie bez minulého roka."
+      ],
+      [
+        "Šéfov pocit z čísla, ktorý je silnejší než matematika."
+      ]
+    ]
+  },
+  {
+    "question": "Čo nám poskytne úplne nový dátový zdroj?",
+    "picks": 1,
+    "examples": [
+      [
+        "Čerstvé dáta zo zálohy vytvorenej minulý rok."
+      ],
+      [
+        "Podozrivo dokonalý export s rovnakou hodnotou vo všetkých riadkoch."
+      ]
+    ]
+  },
+  {
+    "question": "Čo je tabu na diskusii s obchodom?",
+    "picks": 1,
+    "examples": [
+      [
+        "Nedopatrením zverejnené skutočné čísla."
+      ],
+      [
+        "Nepríjemná technická podrobnosť nazývaná realita."
+      ]
+    ]
+  },
+  {
+    "question": "Čo bude hlavným argumentom na porade o kapacite?",
+    "picks": 1,
+    "examples": [
+      [
+        "Zázračná kapacitná tabuľka, ktorá má pre všetkých 120 %."
+      ],
+      [
+        "Firemná presilovka: sedem zadávateľov na jedného analytika."
+      ]
+    ]
+  },
+  {
+    "question": "Čo zaručene dostaneš, keď pošleš report naraz 30 príjemcom?",
+    "picks": 1,
+    "examples": [
+      [
+        "Mail „len pripomínam“ po štyroch minútach."
+      ],
+      [
+        "Tridsať minút čakania na jedno „OK“ v Teamse."
+      ]
+    ]
+  },
+  {
+    "question": "Čo sa ukázalo byť najväčším rizikom novej analytickej kampane?",
+    "picks": 1,
+    "examples": [
+      [
+        "Kampaň s definovanou cieľovou skupinou „všetci okrem niektorých“."
+      ],
+      [
+        "Nová kampaň s termínom štartu pred schválením zadania."
+      ]
+    ]
+  },
+  {
+    "question": "Čo sa skrýva v poznámkach k záznamom z distribučnej siete?",
+    "picks": 1,
+    "examples": [
+      [
+        "Dátový záznam s produktom „Nerozumiem“."
+      ],
+      [
+        "Tajomné číslo zo súboru, ktorý vlastní externý maklér."
+      ]
+    ]
+  },
+  {
+    "question": "Čo môže nakoniec za to, že saldo produkcie nesedí?",
+    "picks": 1,
+    "examples": [
+      [
+        "Produkcia zmluvy, ktorá ešte nemá klienta ani produkt."
+      ],
+      [
+        "Maklérska produkcia započítaná dvakrát, lebo je dôležitá."
+      ]
+    ]
+  },
+  {
+    "question": "Čo bude novým produktom nevyužiteľným pre 99 % klientov?",
+    "picks": 1,
+    "examples": [
+      [
+        "Ponuka poistenia majetku pre klienta bez majetku."
+      ],
+      [
+        "Poistenie proti nekonečným požiadavkám obchodníkov."
+      ]
+    ]
+  },
+  {
+    "question": "Čo sa spravidla stane po slávnostnom ukončení projektu?",
+    "picks": 1,
+    "examples": [
+      [
+        "Tri dodatočné požiadavky po schválení finálnej verzie."
+      ],
+      [
+        "Prepracovanie prepracovania po porade o prepracovaní."
+      ]
+    ]
+  },
+  {
+    "question": "Čo sa doplnilo do evidencie úloh, keď tam konečne nič nebolo?",
+    "picks": 1,
+    "examples": [
+      [
+        "Jednorazová požiadavka, ktorá sa opakuje každé ráno."
+      ],
+      [
+        "Pozastavený projekt, ktorý je zrazu urgentný."
+      ]
+    ]
+  },
+  {
+    "question": "Čo je najväčšia motivácia pri otvorení SAS-u v pondelok ráno?",
+    "picks": 1,
+    "examples": [
+      [
+        "Šálka kávy financovaná zo súkromných zdrojov."
+      ],
+      [
+        "CTRL+Z, najpopulárnejší analytický nástroj."
+      ]
+    ]
+  },
+  {
+    "question": "Čo je najlepšia metóda na získanie podkladov od kolegov?",
+    "picks": 1,
+    "examples": [
+      [
+        "Doručenie požiadavky cez Teams, e-mail, telefonát a kuchynku."
+      ],
+      [
+        "Mail „len pripomínam“ po štyroch minútach."
+      ]
+    ]
+  },
+  {
+    "question": "Čo vyžaduje samostatný meeting, workshop a následný follow-up?",
+    "picks": 1,
+    "examples": [
+      [
+        "Hodinová debata o rozdiele medzi „a“ a „alebo“."
+      ],
+      [
+        "Dve hodiny diskusie o farbe jednej ikony."
+      ]
+    ]
+  },
+  {
+    "question": "Čo priniesol mesačný audit produktových atribútov?",
+    "picks": 1,
+    "examples": [
+      [
+        "Produktový číselník s vlastnou politickou orientáciou."
+      ],
+      [
+        "Dátový záznam s produktom „Nerozumiem“."
+      ]
+    ]
+  },
+  {
+    "question": "Čo podľa vedenia znamená „okamžitý report“?",
+    "picks": 1,
+    "examples": [
+      [
+        "Termín dodania: ideálne včera."
+      ],
+      [
+        "„Potrebujeme len jednu tabuľku, nič komplikované.“"
+      ]
+    ]
+  },
+  {
+    "question": "Čo je najobľúbenejším filtrom obchodného riaditeľa?",
+    "picks": 1,
+    "examples": [
+      [
+        "Filter „Zobraziť len úspešných kolegov“."
+      ],
+      [
+        "Filter so skrytým jedným okresom."
+      ]
+    ]
+  },
+  {
+    "question": "Čo by malo byť vytlačené na firemnej pracovnej stoličke?",
+    "picks": 1,
+    "examples": [
+      [
+        "KPI analytika: počet zadržaných nadávok za hodinu."
+      ],
+      [
+        "ticho"
+      ]
+    ]
+  },
+  {
+    "question": "Čo v reportoch reprezentuje kategória „Nezaradené“?",
+    "picks": 1,
+    "examples": [
+      [
+        "Produkt „ostatné“, tvoriaci polovicu portfólia."
+      ],
+      [
+        "Dátový záznam s produktom „Nerozumiem“."
+      ]
+    ]
+  },
+  {
+    "question": "Čo po sebe zanechal CRM tím, keď bolo IT na dovolenke?",
+    "picks": 1,
+    "examples": [
+      [
+        "Nekonečný cyklus TEST, PROD, OPRAVA, TEST, PROD."
+      ],
+      [
+        "Presunutie celého chaosu na nový SharePoint."
+      ]
+    ]
+  },
+  {
+    "question": "Čo objavíš v šesťročnej SAS procedúre bez dokumentácie?",
+    "picks": 1,
+    "examples": [
+      [
+        "DATA step dlhý 900 riadkov bez jediného komentára."
+      ],
+      [
+        "Komentár v SQL: „NEVYMAZÁVAŤ!!! neviem prečo.“"
+      ]
+    ]
+  },
+  {
+    "question": "Čo si nováčik zapamätá z prvého produktového školenia?",
+    "picks": 1,
+    "examples": [
+      [
+        "Uvítacia prezentácia s posledným slajdom „Veľa šťastia.“"
+      ],
+      [
+        "Povinné školenie o tom, ako si nájsť odpoveď bez otravovania seniora."
+      ]
+    ]
+  },
+  {
+    "question": "Čo stojí za výnimočnou konverziou v jednej pobočke?",
+    "picks": 1,
+    "examples": [
+      [
+        "Pobočka s bezchybnými výsledkami, pretože neposlala žiadne dáta."
+      ],
+      [
+        "Región s jedným aktívnym klientom a úžasným rastom o 100 %."
+      ]
+    ]
+  },
+  {
+    "question": "Čo je slávnostné finále porady, na ktorej sa nič nerozhodlo?",
+    "picks": 1,
+    "examples": [
+      [
+        "Rozhodnutie, že rozhodnutie sa presunie na budúci týždeň."
+      ],
+      [
+        "Stretnutie na schválenie termínu ďalšieho stretnutia."
+      ]
+    ]
+  },
+  {
+    "question": "Čo by mal obsahovať checklist pred odchodom na dovolenku?",
+    "picks": 1,
+    "examples": [
+      [
+        "Dovolenka schválená s podmienkou dodať všetky budúce úlohy."
+      ],
+      [
+        "Dovolenkový autoresponder s vetou „v urgentných prípadoch ma kontaktujte“."
+      ]
+    ]
+  },
+  {
+    "question": "Čo by sa malo vyšetriť po podozrivo hladkej uzávierke?",
+    "picks": 1,
+    "examples": [
+      [
+        "Nedopatrením zverejnené skutočné čísla."
+      ],
+      [
+        "Podozrivo dokonalý export s rovnakou hodnotou vo všetkých riadkoch."
+      ]
+    ]
+  },
+  {
+    "question": "Čo je vrcholom pracovného dňa na home office?",
+    "picks": 1,
+    "examples": [
+      [
+        "Simulovaná produktivita pohybom myši."
+      ],
+      [
+        "Vypnutie notifikácií Teams bez pocitu viny."
+      ]
+    ]
+  },
+  {
+    "question": "Čo je najzávažnejšia chyba v špecifikácii PBI reportu?",
+    "picks": 1,
+    "examples": [
+      [
+        "Zadanie bez začiatku, konca a dát."
+      ],
+      [
+        "Tooltip dlhší než pracovná zmluva."
+      ]
+    ]
+  },
+  {
+    "question": "Čo sa ocitlo v reporte pre top manažment po zmene metodiky?",
+    "picks": 1,
+    "examples": [
+      [
+        "GWP navýšené o očakávania obchodného oddelenia."
+      ],
+      [
+        "Slajd s grafom, ktorý sme nahradili obrázkom usmiateho človeka."
+      ]
+    ]
+  },
+  {
+    "question": "Čo je aktuálne najväčšou technologickou inováciou v kancelárii?",
+    "picks": 1,
+    "examples": [
+      [
+        "Automatizovaný proces, ktorý sa spúšťa zaklopaním na stôl analytika."
+      ],
+      [
+        "Celý mesačný rozpočet AI kreditov spotrebovaný na vysvetľovanie jednej podmienky."
+      ]
+    ]
+  },
+  {
+    "question": "Čo spraví z dobrého analytika seniora za tri pracovné dni?",
+    "picks": 1,
+    "examples": [
+      [
+        "Onboarding zakončený samostatnou mesačnou uzávierkou."
+      ],
+      [
+        "Nadšený absolvent s návrhom prerobiť celý dátový sklad."
+      ]
+    ]
+  },
+  {
+    "question": "Čo sa ukrývalo pod tlačidlom „Opraviť dáta“?",
+    "picks": 1,
+    "examples": [
+      [
+        "Dátová oprava vykonaná zmenou farby bunky na zelenú."
+      ],
+      [
+        "Oprava chyby, po ktorej vznikli tri nové."
+      ]
+    ]
+  },
+  {
+    "question": "Čo je povinná súčasť preberania agendy po kolegovi?",
+    "picks": 1,
+    "examples": [
+      [
+        "Oficiálny handover: „Keby niečo, ja už tu nebudem.“"
+      ],
+      [
+        "Odovzdanie tajomného priečinka s názvom „Na toto nesiahaj“."
+      ]
+    ]
+  },
+  {
+    "question": "Čo býva najpresnejšou predikciou produkcie na konci mesiaca?",
+    "picks": 1,
+    "examples": [
+      [
+        "Pevne zadaný dátum z minulého roka v predikcii."
+      ],
+      [
+        "Podozrivo úspešná produkcia z posledného dňa v mesiaci."
+      ]
+    ]
+  },
+  {
+    "question": "Čo sa vlastne rozumie pod digitalizáciou distribúcie?",
+    "picks": 1,
+    "examples": [
+      [
+        "AI automatizácia prepisovania čísel z Excelu do PowerPointu."
+      ],
+      [
+        "Vyexportovanie všetkých dát do Excelu, lebo interaktívny report je príliš interaktívny."
+      ]
+    ]
+  },
+  {
+    "question": "Čo sa zmenilo, keď sme začali merať kvalitu zadaní?",
+    "picks": 1,
+    "examples": [
+      [
+        "Otázka „prečo je to také komplikované?“ po doplnení 85 pravidiel."
+      ],
+      [
+        "Úloha označená ako jednoduchá po tom, čo si na nej vylámal zuby celý tím."
+      ]
+    ]
+  },
+  {
+    "question": "Čo je podľa analytikov posledná nádej na záchranu uzávierky?",
+    "picks": 1,
+    "examples": [
+      [
+        "Uzávierka vykonaná silou vôle."
+      ],
+      [
+        "Dashboard, pri ktorom pomáha už len svätená voda."
+      ]
+    ]
+  },
+  {
+    "question": "Čo je najčastejší dôvod, prečo má tabuľka 34 miliónov riadkov?",
+    "picks": 1,
+    "examples": [
+      [
+        "Pracovná tabuľka s 18 miliónmi riadkov kvôli medzere v kľúči."
+      ],
+      [
+        "Dvojitý JOIN s trojnásobným výsledkom."
+      ]
+    ]
+  },
+  {
+    "question": "Čo je pracovná verzia dovolenky all inclusive?",
+    "picks": 1,
+    "examples": [
+      [
+        "Naplánovaná dovolenka s otvoreným služobným notebookom."
+      ],
+      [
+        "Analytik na dovolenke, ktorý rieši prístupové práva cez telefón."
+      ]
+    ]
+  },
+  {
+    "question": "Čo má najlepšiu návratnosť investície v CRM oddelení?",
+    "picks": 1,
+    "examples": [
+      [
+        "Šálka kávy financovaná zo súkromných zdrojov."
+      ],
+      [
+        "Vypnutie notifikácií Teams bez pocitu viny."
+      ]
+    ]
+  },
+  {
+    "question": "Čo vystavuje kolegov v najlepšom svetle pred uzávierkou?",
+    "picks": 1,
+    "examples": [
+      [
+        "Červená šípka premaľovaná na zelenú."
+      ],
+      [
+        "Nadšený status „on track“ deň pred katastrofou."
+      ]
+    ]
+  },
+  {
+    "question": "Čo by mal obsahovať automatický e-mail o neúspešnom jobe?",
+    "picks": 1,
+    "examples": [
+      [
+        "Ranné hlásenie „máme problém“ bez akejkoľvek ďalšej informácie."
+      ],
+      [
+        "Do kelu, zase sú tam duplicity."
+      ]
+    ]
+  },
+  {
+    "question": "Čo je dôvod, prečo maklér dostal jeden report päťkrát?",
+    "picks": 1,
+    "examples": [
+      [
+        "Sprostredkovateľ, ktorému report posielame aj po zániku spolupráce."
+      ],
+      [
+        "Automatická pozvánka na poradu pri každom novom e-maile."
+      ]
+    ]
+  },
+  {
+    "question": "Čo ostane po hľadaní vlastníka dát?",
+    "picks": 1,
+    "examples": [
+      [
+        "Hľadanie zodpovedného človeka v nekonečnej e-mailovej slučke."
+      ],
+      [
+        "Zastupovanie človeka, o ktorom nikto nevie, čo presne robí."
+      ]
+    ]
+  },
+  {
+    "question": "Čo je najnebezpečnejšie, čo môže kolega objaviť na tvojom stole?",
+    "picks": 1,
+    "examples": [
+      [
+        "Zdieľanie obrazovky so súkromným názvom súboru „toto_je_uz_fakt_kkt.xlsx“."
+      ],
+      [
+        "Excel so zoznamom agend, ktoré po mojom odchode ostanú bez majiteľa."
+      ]
+    ]
+  },
+  {
+    "question": "Čo vzniklo po mesačnom vyhodnotení nesplniteľných termínov?",
+    "picks": 1,
+    "examples": [
+      [
+        "Projektový plán s peknými ikonami namiesto termínov."
+      ],
+      [
+        "Písomný súhlas s presunom deadlinu z včera na predvčerom."
+      ]
+    ]
+  },
+  {
+    "question": "Čo si analytik praje po úspešnom uvoľnení datasetu do produkcie?",
+    "picks": 1,
+    "examples": [
+      [
+        "Posledná káva v kuchynke bez požiadavky „len rýchlo“."
+      ],
+      [
+        "neprimeraný pokoj"
+      ]
+    ]
+  },
+  {
+    "question": "Čo je najväčšia slabina aktuálneho obchodného targetu?",
+    "picks": 1,
+    "examples": [
+      [
+        "Plán produkcie zvýšený o 20 % ku koncu roka."
+      ],
+      [
+        "Prísľub kapacity, ktorá neexistuje."
+      ]
+    ]
+  },
+  {
+    "question": "Čo ťa čaká, keď klikneš na „Zobraziť podrobnosti“?",
+    "picks": 1,
+    "examples": [
+      [
+        "Drillthrough do nekonečnej prázdnoty."
+      ],
+      [
+        "Tooltip dlhší než pracovná zmluva."
+      ]
+    ]
+  },
+  {
+    "question": "Čo je potrebné na schválenie nového číselníka?",
+    "picks": 1,
+    "examples": [
+      [
+        "Podpis vedúceho, ktorý sa týka inej verzie dokumentu."
+      ],
+      [
+        "Stretnutie na schválenie termínu ďalšieho stretnutia."
+      ]
+    ]
+  },
+  {
+    "question": "Čo našiel nový CRM report v klientskom kmeni? Dva objavy: ___ a ___.",
+    "picks": 2,
+    "examples": [
+      [
+        "Nový klient, ktorý je v kmeni od roku 2007.",
+        "Klient, ktorý je súčasne aktívny, zaniknutý aj potenciálny."
+      ],
+      [
+        "Tri rovnaké ID klienta s tromi odlišnými menami.",
+        "Kmeň obsahujúci zákazníka s vekom 245 rokov."
+      ]
+    ]
+  },
+  {
+    "question": "Dva záchranné prostriedky pri uzávierke: ___ a ___.",
+    "picks": 2,
+    "examples": [
+      [
+        "Magické stlačenie F5, ktorým sa rieši dátová kvalita.",
+        "Uzávierka vykonaná silou vôle."
+      ],
+      [
+        "Šálka kávy financovaná zo súkromných zdrojov.",
+        "Zúfalé volanie na IT helpdesk v poslednej minúte uzávierky."
+      ]
+    ]
+  },
+  {
+    "question": "Dva najväčšie úspechy prezentované na celofiremnej porade: ___ a ___.",
+    "picks": 2,
+    "examples": [
+      [
+        "Úspešnosť kampane prepočítaná po každom neúspešnom výsledku.",
+        "Zvýšenie výsledku kampane premenovaním neúspechu na potenciál."
+      ],
+      [
+        "Výkonnostná metrika „koláče zjedené na porade“.",
+        "Obchodník s výkonom 120 % po prepočte celého plánu nadol."
+      ]
+    ]
+  },
+  {
+    "question": "Dve univerzálne riešenia všetkých problémov v SAS Guide: ___ a ___.",
+    "picks": 2,
+    "examples": [
+      [
+        "CTRL+Z, najpopulárnejší analytický nástroj.",
+        "Magické stlačenie F5, ktorým sa rieši dátová kvalita."
+      ],
+      [
+        "Query Builder ako náhrada logického myslenia.",
+        "SAS job, ktorý sa volá „DO NOT RUN“ a všetci ho spúšťajú."
+      ]
+    ]
+  },
+  {
+    "question": "Pracovný deň seniorného analytika má dva hlavné míľniky: ___ a ___.",
+    "picks": 2,
+    "examples": [
+      [
+        "Päťminútový call trvajúci do obeda.",
+        "Prvý deň po dovolenke s 19 urgentnými úlohami."
+      ],
+      [
+        "Šálka kávy financovaná zo súkromných zdrojov.",
+        "Pripomienka k pripomienke predchádzajúcej pripomienky."
+      ]
+    ]
+  },
+  {
+    "question": "Dva dôvody, prečo sa nestihne termín kampane: ___ a ___.",
+    "picks": 2,
+    "examples": [
+      [
+        "Podklady, ktoré mali prísť už minulý pondelok.",
+        "Nová kampaň s termínom štartu pred schválením zadania."
+      ],
+      [
+        "Tri dodatočné požiadavky po schválení finálnej verzie.",
+        "Písomný súhlas s presunom deadlinu z včera na predvčerom."
+      ]
+    ]
+  },
+  {
+    "question": "Čo spája všetky naše excelové súbory? ___ a ___.",
+    "picks": 2,
+    "examples": [
+      [
+        "Čísla uložené ako text a text uložený ako dátum.",
+        "Nový súbor „Kópia z FINÁLNA_verzia_18_nové_FINÁLNE“."
+      ],
+      [
+        "Excel s 32 hárkami, z ktorých 31 obsahuje kópiu toho istého.",
+        "Päť stĺpcov s názvom „dátum“ a ani jeden použiteľný."
+      ]
+    ]
+  },
+  {
+    "question": "Dve odporúčania firemného wellness oddelenia: ___ a ___.",
+    "picks": 2,
+    "examples": [
+      [
+        "Tichá meditácia pri načítavaní 2-gigabajtového Excelu.",
+        "Vypnutie notifikácií Teams bez pocitu viny."
+      ],
+      [
+        "Šálka kávy financovaná zo súkromných zdrojov.",
+        "polovica nedele"
+      ]
+    ]
+  },
+  {
+    "question": "Dve záhady, ktoré sa nepodarilo vysvetliť ani po troch poradách: ___ a ___.",
+    "picks": 2,
+    "examples": [
+      [
+        "Report predpisu s 12 rôznymi definíciami predpisu.",
+        "Mimoriadna porada o jednom eure rozdielu v GWP."
+      ],
+      [
+        "Dva vizuály, ktoré ukazujú dve rozdielne pravdy.",
+        "Dve nezávislé pravdy v jednej kontingenčnej tabuľke."
+      ]
+    ]
+  },
+  {
+    "question": "Dve kvalifikácie budúceho šéfa reportingu: ___ a ___.",
+    "picks": 2,
+    "examples": [
+      [
+        "Vysoká škola života s doktorátom z pridávania priorít.",
+        "Hlavný KPI riaditeľa: počet úloh, ktoré už nerieši on."
+      ],
+      [
+        "Nový vedúci, ktorý verí, že kapacita je flexibilná jednotka.",
+        "Obchodný expert na analytiku po absolvovaní jedného webinára."
+      ]
+    ]
+  },
+  {
+    "question": "Dve hlavné požiadavky na nový dashboard: ___ a ___.",
+    "picks": 2,
+    "examples": [
+      [
+        "PBI dashboard s 24 kartami KPI a žiadnou myšlienkou.",
+        "Záhadná požiadavka, aby boli všetky reporty „také modernejšie“."
+      ],
+      [
+        "Graf skrátený na os Y od 99,8 %.",
+        "Slajd s grafom, ktorý sme nahradili obrázkom usmiateho človeka."
+      ]
+    ]
+  },
+  {
+    "question": "V agende maklérov sa stretli dva nečakané javy: ___ a ___.",
+    "picks": 2,
+    "examples": [
+      [
+        "Maklérska produkcia započítaná dvakrát, lebo je dôležitá.",
+        "Maklér evidovaný súčasne vo všetkých regiónoch."
+      ],
+      [
+        "Maklér, ktorý požaduje vlastné farby v centrálnom reporte.",
+        "Sprostredkovateľ, ktorému report posielame aj po zániku spolupráce."
+      ]
+    ]
+  },
+  {
+    "question": "Čo tvorí dokonalú CRM synergiu? ___ a ___.",
+    "picks": 2,
+    "examples": [
+      [
+        "Report pre report o reporte.",
+        "Čerstvo vytvorený dashboard na monitorovanie starých dashboardov."
+      ],
+      [
+        "Kolega, ktorý nevie, čo chce, ale vie, že to chce dnes.",
+        "Analytická pracovná skupina na analýzu pracovných skupín."
+      ]
+    ]
+  },
+  {
+    "question": "Čo je tajným motorom úspešného XSell-u?",
+    "picks": 1,
+    "examples": [
+      [
+        "Dvadsať výnimiek z výnimiek a jeden vhodný klient."
+      ],
+      [
+        "CRM scoring podľa počtu kávičiek vypitých zadávateľom."
+      ]
+    ]
+  },
+  {
+    "question": "Čo by si odporučil klientovi, ktorý už má u nás všetky produkty?",
+    "picks": 1,
+    "examples": [
+      [
+        "Odporúčanie dokúpiť si poistenie proti ďalšiemu odporúčaniu."
+      ],
+      [
+        "Balíček vernostných výhod: ďalšie dva telefonáty a tri SMS."
+      ]
+    ]
+  },
+  {
+    "question": "Skutočná definícia úspešnej XSell kampane: ___.",
+    "picks": 1,
+    "examples": [
+      [
+        "Úspešná kampaň s tromi konverziami, z ktorých dve boli testovacie."
+      ],
+      [
+        "Vynikajúci zásah kampane do firemných testovacích účtov."
+      ]
+    ]
+  },
+  {
+    "question": "Čo zistíš, keď začneš analyzovať prienik cieľových skupín?",
+    "picks": 1,
+    "examples": [
+      [
+        "Cieľová skupina XSell-u: všetci klienti okrem všetkých klientov."
+      ],
+      [
+        "Dvadsať výnimiek z výnimiek a jeden vhodný klient."
+      ]
+    ]
+  },
+  {
+    "question": "Čo nám zostalo z cross-sell potenciálu po aplikovaní všetkých výnimiek?",
+    "picks": 1,
+    "examples": [
+      [
+        "Dvadsať výnimiek z výnimiek a jeden vhodný klient."
+      ],
+      [
+        "nič"
+      ]
+    ]
+  },
+  {
+    "question": "Čo má podľa modelu Customer Lifetime Value v našej firme najväčšiu hodnotu?",
+    "picks": 1,
+    "examples": [
+      [
+        "Šálka kávy financovaná zo súkromných zdrojov."
+      ],
+      [
+        "Dôkladne zdokumentované nič."
+      ]
+    ]
+  },
+  {
+    "question": "Nečakaná novinka v modeli Customer Lifetime Value: ___.",
+    "picks": 1,
+    "examples": [
+      [
+        "CRM scoring podľa počtu kávičiek vypitých zadávateľom."
+      ],
+      [
+        "Personalizácia podľa posledného stĺpca v Exceli."
+      ]
+    ]
+  },
+  {
+    "question": "Čo je podľa analytikov tajomstvom dlhodobo spokojného klienta?",
+    "picks": 1,
+    "examples": [
+      [
+        "Balíček vernostných výhod: ďalšie dva telefonáty a tri SMS."
+      ],
+      [
+        "XSell kampaň pre ľudí, ktorí potrebujú hlavne pokoj."
+      ]
+    ]
+  },
+  {
+    "question": "Čo priniesol výpočet hodnoty klienta na päťdesiat rokov dopredu?",
+    "picks": 1,
+    "examples": [
+      [
+        "Model objavujúci obrovský potenciál v uzavretom poistnom kmeni."
+      ],
+      [
+        "Zaokrúhlenie neistoty na dve desatinné miesta."
+      ]
+    ]
+  },
+  {
+    "question": "Čo je najlepšia ponuka pre klienta podľa nášho Next Best Offer modelu?",
+    "picks": 1,
+    "examples": [
+      [
+        "Najlepšia ponuka podľa modelu: zopakovať poslednú neúspešnú ponuku."
+      ],
+      [
+        "Next Best Offer: dajte mi všetci pokoj."
+      ]
+    ]
+  },
+  {
+    "question": "Next Best Offer pre analytika po uzávierke: ___.",
+    "picks": 1,
+    "examples": [
+      [
+        "Next Best Offer: dajte mi všetci pokoj."
+      ],
+      [
+        "Posledná káva v kuchynke bez požiadavky „len rýchlo“."
+      ]
+    ]
+  },
+  {
+    "question": "Čo odporučí NBO, keď mu chýba polovica dát?",
+    "picks": 1,
+    "examples": [
+      [
+        "Dátový model, ktorý namiesto ponuky vygeneroval ospravedlnenie."
+      ],
+      [
+        "Návrh odporúčania, ktorý čaká na odporúčanie ďalšieho výboru."
+      ]
+    ]
+  },
+  {
+    "question": "Čo sa skrýva pod tlačidlom „Vypočítať odporúčanie“?",
+    "picks": 1,
+    "examples": [
+      [
+        "Prompt „urob to tak, aby to sedelo“."
+      ],
+      [
+        "NBO, ktoré sa vždy trafí do produktu z poslednej porady."
+      ]
+    ]
+  },
+  {
+    "question": "Najlepší argument na proaktívnu retenciu: ___.",
+    "picks": 1,
+    "examples": [
+      [
+        "Balíček vernostných výhod: ďalšie dva telefonáty a tri SMS."
+      ],
+      [
+        "Mimoriadna retencia analytika prostredníctvom zvýšenia počtu jeho úloh."
+      ]
+    ]
+  },
+  {
+    "question": "Čo je výsledkom retenčného modelu, ktorý označil vlastné oddelenie ako rizikové?",
+    "picks": 1,
+    "examples": [
+      [
+        "Storno model odhaľujúci vysoké riziko odchodu celého CRM."
+      ],
+      [
+        "Mimoriadna retencia analytika prostredníctvom zvýšenia počtu jeho úloh."
+      ]
+    ]
+  },
+  {
+    "question": "Čo dostane klient, ktorý práve požiadal o zrušenie zmluvy?",
+    "picks": 1,
+    "examples": [
+      [
+        "SMS s textom „Je nám ľúto, že od nás plánujete odísť“, poslaná omylom všetkým."
+      ],
+      [
+        "Balíček vernostných výhod: ďalšie dva telefonáty a tri SMS."
+      ]
+    ]
+  },
+  {
+    "question": "Čo by dokázalo udržať analytika v poisťovni ďalších desať rokov?",
+    "picks": 1,
+    "examples": [
+      [
+        "Ponuka vyššieho platu výmenou za ďalších šesť reportov."
+      ],
+      [
+        "Vypnutie notifikácií Teams bez pocitu viny."
+      ]
+    ]
+  },
+  {
+    "question": "Hlavný dôvod, prečo bola proaktívna retencia aktivovaná až po storne: ___.",
+    "picks": 1,
+    "examples": [
+      [
+        "Proaktívna retencia vykonaná s trojmesačným oneskorením."
+      ],
+      [
+        "Preventívne zachraňovanie zmlúv zrušených za minulý kvartál."
+      ]
+    ]
+  },
+  {
+    "question": "Čo v kapacitnom pláne chýba, ale v realite je toho až-až?",
+    "picks": 1,
+    "examples": [
+      [
+        "Tri dodatočné požiadavky po schválení finálnej verzie."
+      ],
+      [
+        "Rýchla úloha vyriešená len pomocou dvoch dní nadčasov."
+      ]
+    ]
+  },
+  {
+    "question": "Čo je najdôležitejší predpoklad ročného plánovania?",
+    "picks": 1,
+    "examples": [
+      [
+        "Ročný plán schvaľovaný v novembri toho istého roka."
+      ],
+      [
+        "Kapacitná rezerva v podobe človeka, ktorého ešte ani nenabrali."
+      ]
+    ]
+  },
+  {
+    "question": "Čo sa pri plánovaní ďalšieho roka opäť nezohľadnilo?",
+    "picks": 1,
+    "examples": [
+      [
+        "Kapacitný plán s nulou hodín na prepracovanie."
+      ],
+      [
+        "Päť paralelných projektov využívajúcich toho istého analytika na plný úväzok."
+      ]
+    ]
+  },
+  {
+    "question": "Čo by sme potrebovali na splnenie plánu pri súčasnom počte ľudí?",
+    "picks": 1,
+    "examples": [
+      [
+        "Dočasné rozšírenie týždňa na deväť pracovných dní."
+      ],
+      [
+        "Kapacitná rezerva v podobe človeka, ktorého ešte ani nenabrali."
+      ]
+    ]
+  },
+  {
+    "question": "Čo sa skrýva v excelovskej bunke s názvom „rezerva“?",
+    "picks": 1,
+    "examples": [
+      [
+        "Prísľub kapacity, ktorá neexistuje."
+      ],
+      [
+        "Headcount naplánovaný na obdobie po odovzdaní projektu."
+      ]
+    ]
+  },
+  {
+    "question": "Prvý test, ktorý musí zvládnuť nováčik v analytickom CRM: ___.",
+    "picks": 1,
+    "examples": [
+      [
+        "Onboarding zakončený samostatnou mesačnou uzávierkou."
+      ],
+      [
+        "Povinné školenie o tom, ako si nájsť odpoveď bez otravovania seniora."
+      ]
+    ]
+  },
+  {
+    "question": "Čo obsahuje uvítací balíček pre nového zamestnanca?",
+    "picks": 1,
+    "examples": [
+      [
+        "Uvítacia prezentácia s posledným slajdom „Veľa šťastia.“"
+      ],
+      [
+        "Rozlúčkový darček: prístupy, ktoré mi desať rokov chýbali."
+      ]
+    ]
+  },
+  {
+    "question": "Čo má byť v inzeráte na pozíciu junior analytika?",
+    "picks": 1,
+    "examples": [
+      [
+        "Junior s požiadavkou pätnástich rokov skúseností."
+      ],
+      [
+        "Pracovný inzerát na jednorožca so znalosťou SAS-u."
+      ]
+    ]
+  },
+  {
+    "question": "Čo si nováčik odnesie zo svojho prvého týždňa?",
+    "picks": 1,
+    "examples": [
+      [
+        "Nováčik, ktorý v prvý deň dostal prístup k Excelu a v treťom mesiaci k dátam."
+      ],
+      [
+        "Junior, ktorý omylom našiel chybu v reportoch za posledných osem rokov."
+      ]
+    ]
+  },
+  {
+    "question": "Čo zamlčíme nováčikovi do skončenia skúšobnej doby?",
+    "picks": 1,
+    "examples": [
+      [
+        "Mentoring formou preposlania sedemročného e-mailového vlákna."
+      ],
+      [
+        "Oficiálny handover: „Keby niečo, ja už tu nebudem.“"
+      ]
+    ]
+  },
+  {
+    "question": "Čo je podľa vedenia dostatočný dôvod na zvolanie mimoriadnej porady?",
+    "picks": 1,
+    "examples": [
+      [
+        "Mimoriadna porada o jednom eure rozdielu v GWP."
+      ],
+      [
+        "Červená bodka na dashboarde, ktorá zvoláva operatívnu poradu."
+      ]
+    ]
+  },
+  {
+    "question": "Čo si riaditeľ predstavuje pod vetou „toto si zautomatizujeme“?",
+    "picks": 1,
+    "examples": [
+      [
+        "AI automatizácia prepisovania čísel z Excelu do PowerPointu."
+      ],
+      [
+        "Automatizovaný proces, ktorý sa spúšťa zaklopaním na stôl analytika."
+      ]
+    ]
+  },
+  {
+    "question": "Čo býva najpresnejším ukazovateľom riaditeľského rozhodovania?",
+    "picks": 1,
+    "examples": [
+      [
+        "Strategické rozhodnutie na základe screenshotu bez popisu osi."
+      ],
+      [
+        "Vedenie nadšené z trendu, ktorý vznikol otočením obrázka."
+      ]
+    ]
+  },
+  {
+    "question": "Čo v prezentácii vyvolá reakciu „je to na mňa moc technické“?",
+    "picks": 1,
+    "examples": [
+      [
+        "Nepríjemná technická podrobnosť nazývaná realita."
+      ],
+      [
+        "Odstránenie všetkých čísiel z analytickej prezentácie."
+      ]
+    ]
+  },
+  {
+    "question": "Výsledok pripomienky „je to na mňa moc technické“: ___.",
+    "picks": 1,
+    "examples": [
+      [
+        "Požiadavka vysvetliť dátový model pomocou troch smajlíkov."
+      ],
+      [
+        "Slajd s grafom, ktorý sme nahradili obrázkom usmiateho človeka."
+      ]
+    ]
+  },
+  {
+    "question": "Čo má nahradiť technické vysvetlenie na porade vedenia?",
+    "picks": 1,
+    "examples": [
+      [
+        "Požiadavka vysvetliť dátový model pomocou troch smajlíkov."
+      ],
+      [
+        "Slajd s grafom, ktorý sme nahradili obrázkom usmiateho človeka."
+      ]
+    ]
+  },
+  {
+    "question": "Čo je podľa manažmentu najmodernejšie využitie AI?",
+    "picks": 1,
+    "examples": [
+      [
+        "Nákladný model umelej inteligencie, ktorý sumarizuje „OK“."
+      ],
+      [
+        "AI automatizácia prepisovania čísel z Excelu do PowerPointu."
+      ]
+    ]
+  },
+  {
+    "question": "Čo vygeneroval Copilot pri písaní SQL?",
+    "picks": 1,
+    "examples": [
+      [
+        "Copilot s istotou vysvetľujúci neexistujúcu tabuľku."
+      ],
+      [
+        "Stopercentná dôvera v SQL z Copilota, ktoré ešte nikto nespustil."
+      ]
+    ]
+  },
+  {
+    "question": "Čo vznikne, keď AI dostane zadanie od piatich riaditeľov naraz?",
+    "picks": 1,
+    "examples": [
+      [
+        "AI vygenerovala desať verzií zadania a žiadnu požiadavku."
+      ],
+      [
+        "Prompt „urob to tak, aby to sedelo“."
+      ]
+    ]
+  },
+  {
+    "question": "Čo zostane AI po automatizácii všetkých reportov?",
+    "picks": 1,
+    "examples": [
+      [
+        "AI agent na monitorovanie iných AI agentov."
+      ],
+      [
+        "Umelá inteligencia čakajúca na schválenie prirodzenej inteligencie."
+      ]
+    ]
+  },
+  {
+    "question": "Čo zostane na človeku, keď Copilot prevezme jednoduché úlohy?",
+    "picks": 1,
+    "examples": [
+      [
+        "Celý mesačný rozpočet AI kreditov spotrebovaný na vysvetľovanie jednej podmienky."
+      ],
+      [
+        "Copilotov návod na aktualizáciu reportu, ktorý sme zrušili pred dvoma rokmi."
+      ]
+    ]
+  },
+  {
+    "question": "Čo nám najviac chýba v Microsoft Teams?",
+    "picks": 1,
+    "examples": [
+      [
+        "Vypnutie notifikácií Teams bez pocitu viny."
+      ],
+      [
+        "Kolektívne ticho po otázke „Kto si to teda zoberie?“"
+      ]
+    ]
+  },
+  {
+    "question": "Čo by Teams mal automaticky zablokovať po 16:00?",
+    "picks": 1,
+    "examples": [
+      [
+        "Teams meeting zvolaný kvôli otázke „máš minútku?“."
+      ],
+      [
+        "Tri súbežné Teams hovory a človek, ktorý je na všetkých „aktívny“."
+      ]
+    ]
+  },
+  {
+    "question": "Čo je najhoršie prekvapenie pri zapnutom mikrofóne v Teamse?",
+    "picks": 1,
+    "examples": [
+      [
+        "Všetci účastníci zapnutí na mute okrem človeka, ktorý obeduje."
+      ],
+      [
+        "Zdieľanie obrazovky so súkromným názvom súboru „toto_je_uz_fakt_kkt.xlsx“."
+      ]
+    ]
+  },
+  {
+    "question": "Čo je najlepší spôsob, ako ukončiť Teams poradu bez ďalších úloh?",
+    "picks": 1,
+    "examples": [
+      [
+        "Kolektívne ticho po otázke „Kto si to teda zoberie?“"
+      ],
+      [
+        "Vypnutie notifikácií Teams bez pocitu viny."
+      ]
+    ]
+  },
+  {
+    "question": "Čo bude novým symbolom NFI?",
+    "picks": 1,
+    "examples": [
+      [
+        "NFI bingo počas štvrťročnej prezentácie."
+      ],
+      [
+        "Hypotetický súboj o putovný pohár NFI."
+      ]
+    ]
+  },
+  {
+    "question": "Čo je podľa našej najnovšej metodiky súčasťou NFI?",
+    "picks": 1,
+    "examples": [
+      [
+        "Metodika NFI vysvetlená prostredníctvom ďalšej metodiky."
+      ],
+      [
+        "NFI report s podmienkou „ak sa to podarí zrátať“."
+      ]
+    ]
+  },
+  {
+    "question": "Čo odhalí prvý detailný rozpad NFI?",
+    "picks": 1,
+    "examples": [
+      [
+        "Detailný rozpad NFI rozpadnutý na 43 pracovných súborov."
+      ],
+      [
+        "Tri farebné šípky, dve poznámky pod čiarou a nevysvetlený rozdiel v NFI."
+      ]
+    ]
+  },
+  {
+    "question": "Čo sa objaví na ďalšom slajde prezentácie o NFI?",
+    "picks": 1,
+    "examples": [
+      [
+        "NFI v červenom rámčeku s poznámkou „metodiku ešte doladíme“."
+      ],
+      [
+        "Tri farebné šípky, dve poznámky pod čiarou a nevysvetlený rozdiel v NFI."
+      ]
+    ]
+  },
+  {
+    "question": "Pali Pitoňak a Roman Juráš v absurdnej CRM súťaži. Hlavná cena: ___.",
+    "picks": 1,
+    "examples": [
+      [
+        "Fiktívna kancelárska olympiáda o Zlatý Excel Paliho Pitoňaka."
+      ],
+      [
+        "Hypotetický súboj o putovný pohár NFI."
+      ]
+    ]
+  },
+  {
+    "question": "Čo je najťažšou disciplínou fiktívnej CRM olympiády Paliho Pitoňaka?",
+    "picks": 1,
+    "examples": [
+      [
+        "Prepracovanie prepracovania po porade o prepracovaní."
+      ],
+      [
+        "Zlatá medaila za profesionálne odkladanie hlúpych úloh."
+      ]
+    ]
+  },
+  {
+    "question": "Roman Juráš a záhada CRM. Hlavný motív novej fiktívnej epizódy: ___.",
+    "picks": 1,
+    "examples": [
+      [
+        "Film „Roman Juráš a tajomstvo strateného slicra“."
+      ],
+      [
+        "Komiksová miniséria „Pali Pitoňak: Záhada siedmich priorít“."
+      ]
+    ]
+  },
+  {
+    "question": "Dve povinné položky v agende XSell workshopu: ___ a ___.",
+    "picks": 2,
+    "examples": [
+      [
+        "XSell na klienta, ktorému sme minulý týždeň poslali tri rovnaké ponuky.",
+        "Dvadsať výnimiek z výnimiek a jeden vhodný klient."
+      ],
+      [
+        "Sedem produktov v domácnosti a stále nesplnený obchodný potenciál.",
+        "Odporúčanie dokúpiť si poistenie proti ďalšiemu odporúčaniu."
+      ]
+    ]
+  },
+  {
+    "question": "Budúcnosť CRM stojí na dvoch pilieroch: ___ a ___.",
+    "picks": 2,
+    "examples": [
+      [
+        "Umelá inteligencia čakajúca na schválenie prirodzenej inteligencie.",
+        "Čerstvo vytvorený dashboard na monitorovanie starých dashboardov."
+      ],
+      [
+        "Report pre report o reporte.",
+        "Firemná stratégia založená na kopírovaní farebných buniek."
+      ]
+    ]
+  },
+  {
+    "question": "Dva lákavé benefity v absurdnom náborovom inzeráte: ___ a ___.",
+    "picks": 2,
+    "examples": [
+      [
+        "Vypnutie notifikácií Teams bez pocitu viny.",
+        "Posledná káva v kuchynke bez požiadavky „len rýchlo“."
+      ],
+      [
+        "Malé občerstvenie ako kompenzácia za štvrťročné prepracovanie.",
+        "Šálka kávy financovaná zo súkromných zdrojov."
+      ]
+    ]
+  },
+  {
+    "question": "Dve posledné nádeje, keď zlyhá AI: ___ a ___.",
+    "picks": 2,
+    "examples": [
+      [
+        "CTRL+Z, najpopulárnejší analytický nástroj.",
+        "Magické stlačenie F5, ktorým sa rieši dátová kvalita."
+      ],
+      [
+        "Dashboard, pri ktorom pomáha už len svätená voda.",
+        "Uzávierka vykonaná silou vôle."
+      ]
+    ]
+  },
+  {
+    "question": "Čo by najlepšie vystihlo chybové hlásenie o nekvalitných dátach v SAS-e?",
+    "picks": 1,
+    "examples": [
+      [
+        "Do kelu, zase sú tam duplicity."
+      ],
+      [
+        "SAS log s novou úrovňou závažnosti „No do kelu“."
+      ]
+    ]
+  },
+  {
+    "question": "Čo je prvá reakcia analytika, ktorý po troch hodinách konečne našiel chybu?",
+    "picks": 1,
+    "examples": [
+      [
+        "Do čerta, prečo má každý klient štyri rodné čísla?"
+      ],
+      [
+        "Do riti, zabudli sme filter na rok."
+      ]
+    ]
+  },
+  {
+    "question": "Čo najlepšie opisuje dnes doručený dataset?",
+    "picks": 1,
+    "examples": [
+      [
+        "Posraté dáta s úplne bezchybným formátovaním."
+      ],
+      [
+        "Dátový bordel označený štítkom „READY“."
+      ]
+    ]
+  },
+  {
+    "question": "Čo je najlepšia odpoveď na vetu „v dátach určite nie je chyba“?",
+    "picks": 1,
+    "examples": [
+      [
+        "Do kelu, zase sú tam duplicity."
+      ],
+      [
+        "Zase ďalšia debilná chyba v dátach."
+      ]
+    ]
+  },
+  {
+    "question": "Čo nájdeš v dátach tesne po tom, ako ich označíš za čisté?",
+    "picks": 1,
+    "examples": [
+      [
+        "Poistka založená 31. februára."
+      ],
+      [
+        "Tri rovnaké ID klienta s tromi odlišnými menami."
+      ]
+    ]
+  },
+  {
+    "question": "Čo je pravdepodobnou príčinou, že report ukazuje o polovicu viac klientov?",
+    "picks": 1,
+    "examples": [
+      [
+        "Dvojitý JOIN s trojnásobným výsledkom."
+      ],
+      [
+        "Tri rovnaké ID klienta s tromi odlišnými menami."
+      ]
+    ]
+  },
+  {
+    "question": "Čo sa objaví v logu po načítaní najnovšieho exportu?",
+    "picks": 1,
+    "examples": [
+      [
+        "Sakra, to bola produkčná tabuľka."
+      ],
+      [
+        "Do riti, zabudli sme filter na rok."
+      ]
+    ]
+  },
+  {
+    "question": "Čo by mal analytik uviesť ako dôvod výpovede?",
+    "picks": 1,
+    "examples": [
+      [
+        "Výpovedná lehota plná urgentných úloh, o ktoré sa nikto nehlásil pred výpoveďou."
+      ],
+      [
+        "Tri urgentné zadania doručené počas porady o znižovaní urgentných zadaní."
+      ]
+    ]
+  },
+  {
+    "question": "Čo si necháš ako suvenír z posledného pracovného dňa?",
+    "picks": 1,
+    "examples": [
+      [
+        "Odovzdanie tajomného priečinka s názvom „Na toto nesiahaj“."
+      ],
+      [
+        "Posledná káva v kuchynke bez požiadavky „len rýchlo“."
+      ]
+    ]
+  },
+  {
+    "question": "Čo dostaneš od nadriadeného päť minút po oznámení výpovede?",
+    "picks": 1,
+    "examples": [
+      [
+        "Ponuka vyššieho platu výmenou za ďalších šesť reportov."
+      ],
+      [
+        "Posledný pracovný deň a nové zadanie s termínom o mesiac."
+      ]
+    ]
+  },
+  {
+    "question": "Najlepší predmet e-mailu s výpoveďou: ___.",
+    "picks": 1,
+    "examples": [
+      [
+        "Out of office s textom „Tentoraz naozaj“."
+      ],
+      [
+        "Výpoveď označená ako nízka priorita."
+      ]
+    ]
+  },
+  {
+    "question": "Čo sa náhle podarí po podaní výpovede?",
+    "picks": 1,
+    "examples": [
+      [
+        "Vypnutie notifikácií Teams bez pocitu viny."
+      ],
+      [
+        "Posledná káva v kuchynke bez požiadavky „len rýchlo“."
+      ]
+    ]
+  },
+  {
+    "question": "Čoho sa tím najviac bojí po odchode analytika?",
+    "picks": 1,
+    "examples": [
+      [
+        "Excel so zoznamom agend, ktoré po mojom odchode ostanú bez majiteľa."
+      ],
+      [
+        "Záchranný plán náhrady analytika tromi nováčikmi."
+      ]
+    ]
+  },
+  {
+    "question": "Čo bude uvedené v poslednej odovzdávacej dokumentácii?",
+    "picks": 1,
+    "examples": [
+      [
+        "Odovzdanie tajomného priečinka s názvom „Na toto nesiahaj“."
+      ],
+      [
+        "Oficiálny handover: „Keby niečo, ja už tu nebudem.“"
+      ]
+    ]
+  },
+  {
+    "question": "Čo by konečne vyriešilo chaos v prioritách?",
+    "picks": 1,
+    "examples": [
+      [
+        "Prioritný konflikt vyriešený pridaním ďalšej priority."
+      ],
+      [
+        "Tlačidlo „Všetko urgentné“ v internom ticketovacom systéme."
+      ]
+    ]
+  },
+  {
+    "question": "Čo je vyššie ako najvyššia priorita?",
+    "picks": 1,
+    "examples": [
+      [
+        "Priorita P0,5, pretože P1 už nestačí."
+      ],
+      [
+        "Priorita najvyššej priority najvyšších priorít."
+      ]
+    ]
+  },
+  {
+    "question": "Čo získaš, keď sa pokúsiš zistiť poradie všetkých urgentných úloh?",
+    "picks": 1,
+    "examples": [
+      [
+        "Dve hodiny strávené prioritizáciou päťminútovej úlohy."
+      ],
+      [
+        "Poradie úloh od najhorúcejšej po horiacu."
+      ]
+    ]
+  },
+  {
+    "question": "Čo je ideálne riešenie situácie, keď máš dve protichodné priority?",
+    "picks": 1,
+    "examples": [
+      [
+        "Prioritný konflikt vyriešený pridaním ďalšej priority."
+      ],
+      [
+        "Preplánovanie priorít ešte pred uložením predošlého plánu."
+      ]
+    ]
+  },
+  {
+    "question": "Čo bude výsledkom porady o prioritách na nasledujúci týždeň?",
+    "picks": 1,
+    "examples": [
+      [
+        "Poradie úloh od najhorúcejšej po horiacu."
+      ],
+      [
+        "Tri urgentné zadania doručené počas porady o znižovaní urgentných zadaní."
+      ]
+    ]
+  },
+  {
+    "question": "Čo je skutočným dôvodom, prečo bola chyba v dátach vedená ako nová funkcionalita?",
+    "picks": 1,
+    "examples": [
+      [
+        "Copilot premenoval chybu na inovatívny výsledok."
+      ],
+      [
+        "Oprava chyby, po ktorej vznikli tri nové."
+      ]
+    ]
+  },
+  {
+    "question": "Čo dostaneš, keď požiadaš o opravený export?",
+    "picks": 1,
+    "examples": [
+      [
+        "Čerstvé dáta zo zálohy vytvorenej minulý rok."
+      ],
+      [
+        "Podozrivo dokonalý export s rovnakou hodnotou vo všetkých riadkoch."
+      ]
+    ]
+  },
+  {
+    "question": "Čo vznikne, keď všetky chybné hodnoty nahradíme nulou?",
+    "picks": 1,
+    "examples": [
+      [
+        "Nulový počet klientov v regióne s najvyššou produkciou."
+      ],
+      [
+        "Zaokrúhlenie neistoty na dve desatinné miesta."
+      ]
+    ]
+  },
+  {
+    "question": "Čo analytikovi najviac chýba pri hľadaní dátovej chyby?",
+    "picks": 1,
+    "examples": [
+      [
+        "Aktualizácia zdrojovej tabuľky bez oznámenia, že sa zmenil jej význam."
+      ],
+      [
+        "Desať rokov historických dát a nulová historická pamäť tímu."
+      ]
+    ]
+  },
+  {
+    "question": "Prekvapivá ingrediencia najnovšej kontroly kvality dát: ___.",
+    "picks": 1,
+    "examples": [
+      [
+        "Kontrola kvality dát, ktorá porovnáva tabuľku samu so sebou."
+      ],
+      [
+        "Vysvetlenie dátovej kvality prostredníctvom troch smajlíkov."
+      ]
+    ]
+  },
+  {
+    "question": "Čo má v CRM vyššiu prioritu než uzávierka?",
+    "picks": 1,
+    "examples": [
+      [
+        "Jediná neurgentná úloha: obed."
+      ],
+      [
+        "Priorita P0,5, pretože P1 už nestačí."
+      ]
+    ]
+  },
+  {
+    "question": "Čo bolo schválené ako oficiálny postup pri zistení chyby?",
+    "picks": 1,
+    "examples": [
+      [
+        "Oficiálny súhlas s ignorovaním reality do budúcej uzávierky."
+      ],
+      [
+        "Dátová oprava vykonaná zmenou farby bunky na zelenú."
+      ]
+    ]
+  },
+  {
+    "question": "Čo by sa malo objaviť v poznámke k reportu, keby ju vedenie nečítalo?",
+    "picks": 1,
+    "examples": [
+      [
+        "Zápisnica s vetou „Je to chyba, ale budeme s ňou žiť“."
+      ],
+      [
+        "Do kelu, zase sú tam duplicity."
+      ]
+    ]
+  },
+  {
+    "question": "Počas výpovednej lehoty mám už len dve priority: ___ a ___.",
+    "picks": 2,
+    "examples": [
+      [
+        "Vypnutie notifikácií Teams bez pocitu viny.",
+        "Posledná káva v kuchynke bez požiadavky „len rýchlo“."
+      ],
+      [
+        "Odovzdanie tajomného priečinka s názvom „Na toto nesiahaj“.",
+        "Out of office s textom „Tentoraz naozaj“."
+      ]
+    ]
+  },
+  {
+    "question": "K špičkovej kvalite dát nám chýba už iba ___ a ___.",
+    "picks": 2,
+    "examples": [
+      [
+        "Kontrola kvality dát, ktorá porovnáva tabuľku samu so sebou.",
+        "Aktualizácia zdrojovej tabuľky bez oznámenia, že sa zmenil jej význam."
+      ],
+      [
+        "CTRL+Z, najpopulárnejší analytický nástroj.",
+        "Magické stlačenie F5, ktorým sa rieši dátová kvalita."
+      ]
+    ]
+  },
+  {
+    "question": "Dva kroky firemného krízového plánu: ___ a ___.",
+    "picks": 2,
+    "examples": [
+      [
+        "Zúfalé volanie na IT helpdesk v poslednej minúte uzávierky.",
+        "Uzávierka vykonaná silou vôle."
+      ],
+      [
+        "Rozhodnutie, že rozhodnutie sa presunie na budúci týždeň.",
+        "Oficiálny súhlas s ignorovaním reality do budúcej uzávierky."
+      ]
+    ]
+  }
+]

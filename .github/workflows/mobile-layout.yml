@@ -7,6 +7,7 @@ on:
       - index.html
       - tests/mobile-layout.cjs
       - tests/gameplay.cjs
+      - tests/card-coverage.json
       - .github/workflows/mobile-layout.yml
 permissions:
   contents: read

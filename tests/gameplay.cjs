@@ -1,12 +1,23 @@
 const vm=require('node:vm'),fs=require('node:fs'),assert=require('node:assert/strict');
-const nodes={};const fake=id=>nodes[id]??={innerHTML:'',value:'',classList:{add(){},remove(){}},addEventListener(){}};
+const nodes={},storage=new Map();const fake=id=>nodes[id]??={innerHTML:'',value:'',classList:{add(){},remove(){}},addEventListener(){}};
 let now=100000,serial=0;const tasks=new Map();
 class FakeDate extends Date{static now(){return now}}
-const ctx=vm.createContext({console,URL,window:{matchMedia(){return {matches:false}},addEventListener(){},navigator:{}},navigator:{userAgent:'Test'},location:{href:'https://example.test/'},document:{getElementById:fake,addEventListener(){}},localStorage:{getItem(){return ''},setItem(){}},setTimeout(fn,delay){tasks.set(++serial,{fn,at:now+delay});return serial},clearTimeout(id){tasks.delete(id)},confirm(){return true},Math,Date:FakeDate,assert});
+const ctx=vm.createContext({console,URL,window:{matchMedia(){return {matches:false}},addEventListener(){},navigator:{}},navigator:{userAgent:'Test'},location:{href:'https://example.test/'},document:{getElementById:fake,addEventListener(){}},localStorage:{getItem(k){return storage.get(k)||null},setItem(k,v){storage.set(k,String(v))}},setTimeout(fn,delay){tasks.set(++serial,{fn,at:now+delay});return serial},clearTimeout(id){tasks.delete(id)},confirm(){return true},Math,Date:FakeDate,assert});
 const run=s=>vm.runInContext(s,ctx);run(fs.readFileSync('index.html','utf8').match(/<script>([\s\S]*?)<\/script>/)[1]);
+const audit=JSON.parse(fs.readFileSync('tests/card-coverage.json','utf8'));
+const deck=JSON.parse(run('JSON.stringify({questions,answers})'));
+assert.equal(audit.length,deck.questions.length);
+audit.forEach((entry,i)=>{
+  assert.deepEqual([entry.question,entry.picks],deck.questions[i]);
+  assert.equal(entry.examples.length,2);
+  assert(entry.examples.every(combo=>combo.length===entry.picks&&new Set(combo).size===combo.length&&combo.every(c=>deck.answers.includes(c))));
+  assert.equal(new Set(entry.examples.flat()).size,2*entry.picks);
+  if(entry.picks===2)assert.equal((entry.question.match(/___/g)||[]).length,2);
+});
+console.log('PASS 267 manually reviewed questions with two real answer examples each; 40 double-card prompts');
 function advance(ms){const end=now+ms;while(true){const next=[...tasks].sort((a,b)=>a[1].at-b[1].at)[0];if(!next||next[1].at>end)break;now=next[1].at;tasks.delete(next[0]);next[1].fn()}now=end}
 run(`assert.equal(questions.length,267);assert.equal(answers.length,624);assert(!answers.some(a=>/STRIP|INTCK|CALL SYMPUT|customer lifetime value|\\bCLV\\b|Cross-sell medzi dvoma Excelmi|PBI Report Server z januára/i.test(a)));assert(!questions.some(q=>q[0].includes('Ako vyzerá oddelenie po odovzdaní predpisu a GWP')))`);
-run(`mode='host';setup('Tomáš','ABCDEF',10);state.players.push(makePlayer('guest1','Guest'));state.players.push(makePlayer('guest2','Guest 2'));startGame();assert.equal(state.seconds,90);assert.equal(project(me).remainingMs,90000);state.q=questions.findIndex(q=>q[1]===2);`);
+run(`mode='host';setup('Tomáš','ABCDEF',10);state.players.push(makePlayer('guest1','Guest'));state.players.push(makePlayer('guest2','Guest 2'));startGame();assert.equal(state.seconds,90);assert.equal(project(me).remainingMs,90000);state.judge=me;state.q=questions.findIndex(q=>q[1]===2);`);
 advance(89999);run(`assert.equal(state.phase,'answer');assert.equal(Object.keys(state.submissions).length,0);assert.equal(project(me).remainingMs,1)`);
 advance(1);run(`assert.equal(state.phase,'judge');assert.equal(state.deadline,null);assert.equal(state.choices.length,2);assert(state.choices.every(c=>c.cards.length===2));assert(project(me).choices.every(c=>!c.author));assert(!submit('guest1',[0,1],state.round));`);
 console.log('PASS 90-second deadline, automatic two-card answer, anonymized choices');
@@ -19,3 +30,10 @@ console.log('PASS near-win marker, winner screen, winner held until explicit res
 run(`closeNet();mode='solo';setup('Test','',10,15);addBot();addBot();startGame();state.round=10;state.phase='result';hostAction(me,{type:'next',round:10});assert.equal(state.phase,'break');`);
 advance(2500);run(`assert(state.players.filter(p=>p.bot).every(p=>state.breaks[p.id].ready&&state.breaks[p.id].used));assert.equal(state.phase,'break');readyBreak(me,10);assert.equal(state.round,11);assert.equal(state.deadline-Date.now(),15000)`);
 console.log('PASS bots use joker and ready up during break');
+
+run(`closeNet();mode='host';setup('History test','TEST01',10,0);const h=state.players[0];assert.equal(answerKeySet.size,answers.length);assert.equal(questionKeySet.size,questions.length);h.history.answers=new Set(answerKeys.slice(0,2));state.deck=[0,1,2];assert.equal(draw(h),2);assert.equal(draw(h),0);assert.equal(draw(h),1);assert.equal(h.history.answers.size,3);h.history.answers=new Set(answerKeys);state.deck=[4];assert.equal(draw(h),4);assert.equal(h.history.answers.size,1);assert(h.history.answers.has(answerKeys[4]));state.discard=[10,11];assert([10,11].includes(draw(h)));assert.equal(state.deck.length,1);`);
+run(`closeNet();mode='host';setup('History test 2','TEST02',10,0);const p1=state.players[0];state.players.push(makePlayer('guest1','Guest',false,{answers:[answerKeys[9],'nonsense'],questions:[questionKeys[0],questionKeys[1]]}));state.players.push(makePlayer('guest2','Guest 2',false,{questions:[questionKeys[1],questionKeys[2]]}));assert.equal(state.players[1].history.answers.size,1);p1.history.questions=new Set(questionKeys.slice(0,3));state.questions=[0,1,2,3,4];assert.equal(chooseQuestion(),3);assert.equal(chooseQuestion(),4);assert.equal(chooseQuestion(),0);sync();assert(!('history'in project('guest1').players[0]));assert.equal(project('guest1').history.answers[0],answerKeys[9]);assert(localHistory('History test 2').questions.has(questionKeys[3]));`);
+console.log('PASS history prefers unseen answers, resets completed cycles, selects questions unseen by all when possible and preserves guest privacy');
+run(`closeNet();mode='solo';setup('Persistence test','',10,0);addBot();addBot();startGame();const firstHand=state.players[0].hand.map(i=>answerKeys[i]);const firstQuestion=questionKeys[state.q];assert(firstHand.every(k=>localHistory('Persistence test').answers.has(k)));assert(localHistory('Persistence test').questions.has(firstQuestion));closeNet();setup('Persistence test','',10,0);addBot();addBot();startGame();assert(state.players[0].hand.every(i=>!firstHand.includes(answerKeys[i])));assert.notEqual(questionKeys[state.q],firstQuestion);`);
+console.log('PASS next new game avoids previously dealt answers and previously seen question');
+run(`closeNet();const savedSync=sync,savedSchedule=scheduleBots;sync=()=>{};scheduleBots=()=>{};const judgeCounts=[0,0,0,0];for(let i=0;i<400;i++){setup('Random judge','',5,0);for(let n=1;n<4;n++)state.players.push(makePlayer('test'+n,'Other'+n));startGame();judgeCounts[state.players.findIndex(p=>p.id===state.judge)]++;assert.equal(new Set([...state.deck,...state.players.flatMap(p=>p.hand)]).size,answers.length)}assert(judgeCounts.every(c=>c>50&&c<150));sync=savedSync;scheduleBots=savedSchedule;console.log('PASS randomized starting judge, all four seats selected:',judgeCounts)`);

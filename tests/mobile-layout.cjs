@@ -63,9 +63,13 @@ const path=require('node:path');
   });
   assert.equal(await page.locator('.victory-hero h1').count(),1);
   await validate('final winner');
+  const previous=await page.evaluate(()=>historyWire(localHistory(state.players[0].name)));
   await page.locator('button[data-act="restart"]').click();
   await validate('rematch settings');
   assert.equal(await page.locator('#lobbyTimer').inputValue(),'90');
+  await page.locator('button[data-act="start"]').click();
+  assert(await page.evaluate(prev=>state.players[0].hand.every(i=>!prev.answers.includes(answerKeys[i]))&&!prev.questions.includes(questionKeys[state.q]),previous),'rematch prioritizes unseen history');
+  await validate('rematch new cards');
   assert.deepEqual(errors,[],'uncaught browser errors');
   await context.close();
  }
