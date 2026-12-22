@@ -8,7 +8,7 @@ Otvorte `index.html` v prehliadači alebo použite GitHub Pages. V nastaveniach 
 
 - **Proti botom:** jeden človek a 2–7 botov, bez potreby internetu.
 - **Online:** hostiteľ vytvorí miestnosť, pozve hráčov cez šesťmiestny kód alebo odkaz a doplní botov. Hostiteľ musí počas hry zostať online.
-- Moderátor sa strieda; hráči anonymne odosielajú jednu alebo dve karty. Moderátor vyberá víťaza kola. Cieľ je 3, 5, 7 alebo 10 bodov. Čas na odpoveď je nastaviteľný (predvolene 30 sekúnd, možnosť vypnutia); po vypršaní času hra doplní náhodnú platnú odpoveď. Po každých desiatich dokončených kolách sa otvorí prestávka so žolíkom: každý hráč môže raz vymeniť dve karty za náhodné a následne potvrdiť pripravenosť. Boti sa pripravia automaticky. Víťaz má samostatnú výsledkovú obrazovku a nová hra vyžaduje potvrdenie hostiteľa.
+- Moderátor sa strieda; hráči anonymne odosielajú jednu alebo dve karty. Moderátor vyberá víťaza kola. Cieľ je 3, 5, 7 alebo 10 bodov. Čas na odpoveď je nastaviteľný (predvolene 90 sekúnd, možnosť vypnutia); po vypršaní času hra doplní náhodnú platnú odpoveď. Po každých desiatich dokončených kolách sa otvorí prestávka so žolíkom: každý hráč môže raz vymeniť dve karty za náhodné a následne potvrdiť pripravenosť. Boti sa pripravia automaticky. Víťaz má samostatnú výsledkovú obrazovku a nová hra vyžaduje potvrdenie hostiteľa.
 
 ## Technické poznámky
 

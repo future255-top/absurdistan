@@ -22,6 +22,8 @@ const path=require('node:path');
    console.log(`PASS ${width}px ${label}: viewport=${layout.vw} scroll=${layout.scrollWidth}`);
   };
   await validate('home');
+  assert.equal(await page.locator('#timerSolo').inputValue(),'90');
+  assert.equal(await page.locator('#timerOnline').inputValue(),'90');
   await page.evaluate(()=>{
    mode='solo';setup('Testovací analytik s dlhším menom','',5);
    for(let i=0;i<7;i++) addBot();
@@ -63,7 +65,7 @@ const path=require('node:path');
   await validate('final winner');
   await page.locator('button[data-act="restart"]').click();
   await validate('rematch settings');
-  assert.equal(await page.locator('#lobbyTimer').inputValue(),'30');
+  assert.equal(await page.locator('#lobbyTimer').inputValue(),'90');
   assert.deepEqual(errors,[],'uncaught browser errors');
   await context.close();
  }
